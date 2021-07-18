@@ -1,1 +1,1 @@
-These are comprehensive notes about computer science with a focus on Front-end.
+These are comprehensive notes trying to cover a wide area of computer science knowledge useful for Front-end Developer.
