@@ -1,0 +1,1 @@
+These are comprehensive notes about computer science with a focus on Front-end.
