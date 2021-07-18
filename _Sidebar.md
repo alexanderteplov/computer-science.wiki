@@ -135,71 +135,71 @@
    - Describe the architecture and patterns of your current project, describe challenges?
    - JS module systems (ES6+ modules, CommonJS)
 9. [Code quality]()
-    1. tools and techniques for ensuring code quality
-    2. test pyramid (All types of tests)
-    3. Unit Testing vs Integration Testing vs E2E Testing
-    4. effective testing strategy for a simple project?
-    5. which code should be covered with unit tests
-    6. code coverage
-    7. Unit tests (What is good unit test? (FIRST principles) understandable and readable, independent and isolated, repeatable and fast,  should be well structured)
-    8. Integration Testing, Acceptance Testing, API testing, UI testing, e2e tests
-    9. TDD explanation
-    10. code smells
-    11. Code standards and lint rules
-    12. complexity measurement (please check cyclomatic code complexity)
-    13. common tools and metrics for measure code quality
-    14. code review checklist that you follow?
-    15. Code review (What to review and When to review, Code Duplication and how to deal with it)
-    16. Convincing the Customer to write unit-tests
-    17. Typescript advantages and disadvantages
-    18. Process of handling Technical Debt, tools for managing technical debt (ex. Sonar)
+   - tools and techniques for ensuring code quality
+   - test pyramid (All types of tests)
+   - Unit Testing vs Integration Testing vs E2E Testing
+   - effective testing strategy for a simple project?
+   - which code should be covered with unit tests
+   - code coverage
+   - Unit tests (What is good unit test? (FIRST principles) understandable and readable, independent and isolated, repeatable and fast,  should be well structured)
+   - Integration Testing, Acceptance Testing, API testing, UI testing, e2e tests
+   - TDD explanation
+   - code smells
+   - Code standards and lint rules
+   - complexity measurement (please check cyclomatic code complexity)
+   - common tools and metrics for measure code quality
+   - code review checklist that you follow?
+   - Code review (What to review and When to review, Code Duplication and how to deal with it)
+   - Convincing the Customer to write unit-tests
+   - Typescript advantages and disadvantages
+   - Process of handling Technical Debt, tools for managing technical debt (ex. Sonar)
 10. [CI/CD/CD, GIT]()
-    1. Describe your project CI/CD pipeline
-    2. CI vs CD vs CD (https://www.atlassian.com/continuous-delivery/ci-vs-ci-vs-cd, https://youtu.be/aoMfbgF2D_4)
-    3. How would you setup CI/CD on the next ideal project
-    4. Preparing pre-hooks, commit styles, CI/CD setup and configuration, linters rules
-    5. Branching Strategy types, their pros/cons (connection between branching strategy and development process, team size, project structure, available environments, large / small merges strategy, feature / protected branches)
-        1. Feature Branch Workflow
-        2. Git Flow
-        3. GitHub flow
-        4. Release Flow / One Flow
-        5. Forking Workflow
-    6. release strategies (Blue/Green, rolling release, canary deployments)
-    7. Merge, Rebase, Interactive Rebase, Squash Rebase
+   - Describe your project CI/CD pipeline
+   - CI vs CD vs CD (https://www.atlassian.com/continuous-delivery/ci-vs-ci-vs-cd, https://youtu.be/aoMfbgF2D_4)
+   - How would you setup CI/CD on the next ideal project
+   - Preparing pre-hooks, commit styles, CI/CD setup and configuration, linters rules
+   - Branching Strategy types, their pros/cons (connection between branching strategy and development process, team size, project structure, available environments, large / small merges strategy, feature / protected branches)
+      - Feature Branch Workflow
+      - Git Flow
+      - GitHub flow
+      - Release Flow / One Flow
+      - Forking Workflow
+   - release strategies (Blue/Green, rolling release, canary deployments)
+   - Merge, Rebase, Interactive Rebase, Squash Rebase
 11. [SDLC Methodologies]()
-    1. What is SDLC? Its phases? SDLC models? (Predictive vs Iterative vs Adaptive)
-    2. What methodology was used on your most recent project? (Its ceremonies, roles, artifacts)
-    3. What Methodology will you choose for the new project?
-    4. Waterfall – stages, pros/cons
-    5. Agile explanation, manifesto pros/cons
-    6. SCRUM, roles, ceremonies
-    7. SCRUM - how to handle some nontrivial scenario (i.e. senior manager asks directly to do something -> only product owner can set up tasks, goals; critical issue before vacation -> check a process with PM, file a ticket, investigate, update the ticket with findings, delegate to the most experienced guy in that area).
-    8. Scrum teams are by definition cross-functional. How do you understand this term?
-    9. What is the length of sprint in SCRUM?
-    10. Do you have grooming sessions? What is the format and the outcome of those?
-    11. Kanban explanation, pros/cons, when to use
-    12. Kanban metrics (e.g. WIP, average dashboard time, max parallel tickets on board, lead time vs cycle time)
-    13. User story DoR and DoD
-    14. Extreme Programming best practices
+   - What is SDLC? Its phases? SDLC models? (Predictive vs Iterative vs Adaptive)
+   - What methodology was used on your most recent project? (Its ceremonies, roles, artifacts)
+   - What Methodology will you choose for the new project?
+   - Waterfall – stages, pros/cons
+   - Agile explanation, manifesto pros/cons
+   - SCRUM, roles, ceremonies
+   - SCRUM - how to handle some nontrivial scenario (i.e. senior manager asks directly to do something -> only product owner can set up tasks, goals; critical issue before vacation -> check a process with PM, file a ticket, investigate, update the ticket with findings, delegate to the most experienced guy in that area).
+   - Scrum teams are by definition cross-functional. How do you understand this term?
+   - What is the length of sprint in SCRUM?
+   - Do you have grooming sessions? What is the format and the outcome of those?
+   - Kanban explanation, pros/cons, when to use
+   - Kanban metrics (e.g. WIP, average dashboard time, max parallel tickets on board, lead time vs cycle time)
+   - User story DoR and DoD
+   - Extreme Programming best practices
 12. [Estimations]()
-    1. Story Point - what for? (metrics Sprint Burndown, Velocity)
-    2. Story Point vs Hours pros/cons
-    3. Estimations techniques (story points, T-Shirt approach, Planning Poker, top-bottom, bottom-up, PERT, ….)
-    4. Estimations in un-known position (unknown scope, unknown technology)
-    5. Explanation on what to do when the estimation is failed
-    6. Take risks into account? estimates multipliers (communication, bug fixing, additional effort on Accessibility, Tests, Cross-browser support, responsive/adaptive design, localization/globalization)
+   - Story Point - what for? (metrics Sprint Burndown, Velocity)
+   - Story Point vs Hours pros/cons
+   - Estimations techniques (story points, T-Shirt approach, Planning Poker, top-bottom, bottom-up, PERT, ….)
+   - Estimations in un-known position (unknown scope, unknown technology)
+   - Explanation on what to do when the estimation is failed
+   - Take risks into account? estimates multipliers (communication, bug fixing, additional effort on Accessibility, Tests, Cross-browser support, responsive/adaptive design, localization/globalization)
 13. [Team management and Soft Skills]()
-    1. Task delegation - what can be and what can’t be delegated
-    2. Motivation techniques
-    3. Deal with arguing junior dev who don’t want to make boring tasks
-    4. Deal with low employee performance
-    5. Time management techniques
-    6. Onboarding process and it goals. Best practices of onboarding for newcomers.
-    7. On-boarding documentation - description of the project, architecture, modules, not obvious solutions, installation process, CI/CD pipelines, branching strategies, environment(s), description of how to contribute and how to use the project.
-    8. How to handle conflicts inside the team
-    9. How to develop and mentor other team members
-    10. How to decompose and assign tasks and how to manage situations when  less senior teammates want to get more and more complex tasks (i.e. assign a part of the task, control execution, create a separate task to get acquainted with a new technology)
-    11. How do you interview candidate and define level
-    12. Own recent failure and the way it was managed/handled.
-    13. Negotiations techniques
-    14. Effective meetings techniques (agenda, timeframe, discussion management, mfu)
+   - Task delegation - what can be and what can’t be delegated
+   - Motivation techniques
+   - Deal with arguing junior dev who don’t want to make boring tasks
+   - Deal with low employee performance
+   - Time management techniques
+   - Onboarding process and it goals. Best practices of onboarding for newcomers.
+   - On-boarding documentation - description of the project, architecture, modules, not obvious solutions, installation process, CI/CD pipelines, branching strategies, environment(s), description of how to contribute and how to use the project.
+   - How to handle conflicts inside the team
+   - How to develop and mentor other team members
+   - How to decompose and assign tasks and how to manage situations when  less senior teammates want to get more and more complex tasks (i.e. assign a part of the task, control execution, create a separate task to get acquainted with a new technology)
+   - How do you interview candidate and define level
+   - Own recent failure and the way it was managed/handled.
+   - Negotiations techniques
+   - Effective meetings techniques (agenda, timeframe, discussion management, mfu)
