@@ -1,4 +1,8 @@
 1. [Programming Paradigms]()
+   1. OOP principles, pros/cons
+   1. Functional programming pros/cons
+   1. Functional Programming vs OOP paradigms, composition over inheritance
+   1. Reactive programming (eg. RXJS) pros/cons
 1. [Communication Protocols]()
 1. [Security Basics]()
 1. [Performance Optimizations]()
