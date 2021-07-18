@@ -1,1 +1,1 @@
-These are comprehensive notes trying to cover a wide area of computer science knowledge useful for Front-end Developer.
+These comprehensive notes try to cover a wide area of computer science knowledge related to Front-end.
