@@ -1,139 +1,139 @@
 1. [Programming Paradigms]()
-   1. OOP principles, pros/cons
-      1. Encapsulation
-      2. Abstraction
-      3. Inheritance
-      4. Polymorphism
-      5. Dependency injection
-   2. Functional programming pros/cons
-      1. Pure functions, side effects
-      2. Immutability
-      3. Functions as first-class entities
-      4. Functions composition
-      5. High order functions
-      6. Recursion
-      7. Currying/Partial Application/Memoization
-   3. Functional Programming vs OOP paradigms, composition over inheritance
-   4. Reactive programming (eg. RXJS) pros/cons
-      1. streams, merging, writing declarative code, avoiding callback hell, threading and asynchronous mechanisms implementation, purity, etc.
-      2. Disadvantages, only hard debugging, making documentation, memory consumption, time to start, managing concurrency, data immutability required, Complexity of testing, learning curve
+   - OOP principles, pros/cons
+      - Encapsulation
+      - Abstraction
+      - Inheritance
+      - Polymorphism
+      - Dependency injection
+   - Functional programming pros/cons
+      - Pure functions, side effects
+      - Immutability
+      - Functions as first-class entities
+      - Functions composition
+      - High order functions
+      - Recursion
+      - Currying/Partial Application/Memoization
+   - Functional Programming vs OOP paradigms, composition over inheritance
+   - Reactive programming (eg. RXJS) pros/cons
+      - streams, merging, writing declarative code, avoiding callback hell, threading and asynchronous mechanisms implementation, purity, etc.
+      - Disadvantages, only hard debugging, making documentation, memory consumption, time to start, managing concurrency, data immutability required, Complexity of testing, learning curve
 2. [Communication Protocols]()
-   1. HTTP vs HTTP 2.0 advantages
-   2. WebSockets vs Polling
-   3. What is REST? Maturity levels.
-   4. REST vs GraphQL pros/cons?
-   5. HTTPS purpose
-   6. API Documentation (Swagger, Open API, Postman)
+   - HTTP vs HTTP 2.0 advantages
+   - WebSockets vs Polling
+   - What is REST? Maturity levels.
+   - REST vs GraphQL pros/cons?
+   - HTTPS purpose
+   - API Documentation (Swagger, Open API, Postman)
 3. [Security Basics]()
-   1. Man-in-the-Middle (MITM) Attacks)
-   2. OWASP Top 10
-      1. Injection
-      2. Broken Authentication
-      3. Sensitive data exposure
-      4. XML External Entities (XXE)
-      5. Broken Access control
-      6. Security misconfigurations
-      7. Cross-Site Scripting (XSS) and how to protect from it
-      8. Insecure Deserialization
-      9. Using Components with known vulnerabilities
-      10. Insufficient logging and monitoring
-   3. Explain what is CORS and how it works?
-   4. Explain what is CSP (Content Security Policy)?
-   5. Auth Types that you know (JWT, Cookies, Http-only Cookies, OAuth, Basic, …)
+   - Man-in-the-Middle (MITM) Attacks)
+   - OWASP Top 10
+      - Injection
+      - Broken Authentication
+      - Sensitive data exposure
+      - XML External Entities (XXE)
+      - Broken Access control
+      - Security misconfigurations
+      - Cross-Site Scripting (XSS) and how to protect from it
+      - Insecure Deserialization
+      - Using Components with known vulnerabilities
+      - Insufficient logging and monitoring
+   - Explain what is CORS and how it works?
+   - Explain what is CSP (Content Security Policy)?
+   - Auth Types that you know (JWT, Cookies, Http-only Cookies, OAuth, Basic, …)
 4. [Performance Optimizations]()
-   1. Critical Rendering Path (how browser renders page)
-   2. High performant animations, repaint/reflow, layout thrashing
-   3. Improve loading performance and CRP (lazy loading, priority of the sources, gzip, minification/uglification)
-   4. RAIL Model. Animation (fps), Click Response time, etc.
-   5. PRPL pattern
-   6. Performance measurement and profiling (Chrome Dev Tools, Lighthouse, PageSpeed)
-   7. Network optimizations (images, gzipping, bundling, etc)
-   8. Improving user perception with layout placeholders, async/defer for not blocking the browser.
-   9. HTTP how web browsers load a web resources. lazy loading and resource pre-loading.
-   10. CPU bound operations optimizations
-   11. Web workers
-   12. Service workers
-   13. Memory leaks detection
-   14. V8 hidden classes and inline caching techniques
-   15. How Event Loop works, microtasks
+   - Critical Rendering Path (how browser renders page)
+   - High performant animations, repaint/reflow, layout thrashing
+   - Improve loading performance and CRP (lazy loading, priority of the sources, gzip, minification/uglification)
+   - RAIL Model. Animation (fps), Click Response time, etc.
+   - PRPL pattern
+   - Performance measurement and profiling (Chrome Dev Tools, Lighthouse, PageSpeed)
+   - Network optimizations (images, gzipping, bundling, etc)
+   - Improving user perception with layout placeholders, async/defer for not blocking the browser.
+   - HTTP how web browsers load a web resources. lazy loading and resource pre-loading.
+   - CPU bound operations optimizations
+   - Web workers
+   - Service workers
+   - Memory leaks detection
+   - V8 hidden classes and inline caching techniques
+   - How Event Loop works, microtasks
 5. [Web Application Design and Framework]()
-   1. SPA vs MPA pros/cons
-   2. SSR vs CSR pros/cons
-   3. Micro-frontends, monorepos
-   4. PWA (features list briefly)
-   5. CSS methodologies: BEM, OOCSS, SMACSS, Atomic CSS, CSS-in-JS, CSS Modules
-   6. Angular vs React vs etc how to choose next project framework?
-   7. community, github stars, repos, forks, components
-   8. documentation
-   9. support, new versions
-   10. popularity trends (npm, google, stackoverflow)
-   11. learning curve
-   12. features out of the box
-   13. versions backward compatibility
-   14. native/mobile apps support ?
-   15. bundle size
-   16. flexible/opinionated in project structure/configuration
-   17. ease of integration to existing apps (micro frontends-friendliness)
-   18. production case studies
+   - SPA vs MPA pros/cons
+   - SSR vs CSR pros/cons
+   - Micro-frontends, monorepos
+   - PWA (features list briefly)
+   - CSS methodologies: BEM, OOCSS, SMACSS, Atomic CSS, CSS-in-JS, CSS Modules
+   - Angular vs React vs etc how to choose next project framework?
+   - community, github stars, repos, forks, components
+   - documentation
+   - support, new versions
+   - popularity trends (npm, google, stackoverflow)
+   - learning curve
+   - features out of the box
+   - versions backward compatibility
+   - native/mobile apps support ?
+   - bundle size
+   - flexible/opinionated in project structure/configuration
+   - ease of integration to existing apps (micro frontends-friendliness)
+   - production case studies
 6. [React -OR- Angular framework deep dive]()
-   1. Good in ReactJS (hooks, benefits and weak sides)
-   2. React Hooks? explain why
-   3. What are the common cases to use HOC?
-   4. React meets the functional programming concepts?
-   5. React application performance? Is there some way to measure the react component rendering time?
-   6. How to deal with JavaScript errors with React?
-   7. What do you know about React Context vs redux
-   8. React Fiber, Concurrent Mode (for non technical person)
-   9. React new features ?
-   10. What is reconciliation algorithm, how does it work?
-   11. Redux benefits/drawbacks?
-   12. State management tools – how to organize the global state of the app without Redux (the hooks, unstated, mobx or Apollo).
-   13. What testing strategy do you use?
-   14. How do you handle component reuse?
-   15. When do you use server side rendering and why?
-   16. What state do you put where and why?
-   17. How do you avoid component duplication? (naming)
-   18. How do you handle branding/themes?
-   19. What approach for style scoping do you know?
-   20. How do you handle translations?
-   21. Hooks pros/cons?
+   - Good in ReactJS (hooks, benefits and weak sides)
+   - React Hooks? explain why
+   - What are the common cases to use HOC?
+   - React meets the functional programming concepts?
+   - React application performance? Is there some way to measure the react component rendering time?
+   - How to deal with JavaScript errors with React?
+   - What do you know about React Context vs redux
+   - React Fiber, Concurrent Mode (for non technical person)
+   - React new features ?
+   - What is reconciliation algorithm, how does it work?
+   - Redux benefits/drawbacks?
+   - State management tools – how to organize the global state of the app without Redux (the hooks, unstated, mobx or Apollo).
+   - What testing strategy do you use?
+   - How do you handle component reuse?
+   - When do you use server side rendering and why?
+   - What state do you put where and why?
+   - How do you avoid component duplication? (naming)
+   - How do you handle branding/themes?
+   - What approach for style scoping do you know?
+   - How do you handle translations?
+   - Hooks pros/cons?
 7. [Architecture]()
-   1. What is Software Architecture?
-      1. software elements (modules)
-      2. relations among them (connections and communication protocols)
-      3. properties of both elements and relations (quality attributes)
-      4. constraints
-   2. Steps to define Architecture?
-      1. Identify Stakeholders (to communicate with)
-      2. Understand the Problem, Functional Requirements (solve a valid business problem or have a recognizable return on investment (ROI))
-      3. Identify Design Elements and their Relationships (boundaries and context of the system).
-      4. Evaluate the Architecture Design (Non-Functional Requirements, quality attributes, constraints)
-      5. Prioritize quality attributes (trade-off analysis, suffer ones for others)
-      6. Transform the Architecture Design (quality attributes oriented - optimization of solutions using various patterns)
-      7. Document the results (to facilitate communication between stakeholders)
-   3. Good Architecture principles?
-      1. SOLID
-      2. Separation of concerns (SoC): separate your application into different sections, and each section will address a separate concern.
-      3. System Service Components should be business focused. Security, communications, or system services like logging, profiling, and configuration should be abstracted in the separate components
-      4. Single Responsibility principle: Every module for a single functionality.
-      5. Principle of Least Knowledge (Or Law of Demeter): An object should have limited knowledge about other objects
-      6. DRY
-      7. KISS
-      8. Minimize upfront design: Only design what is necessary. YAGNI ("You ain’t gonna need it"). think Return for Investment (ROI)
-      9. Composition over Inheritance while Reusing the Functionality
-      10. Identify Components and Group them in Logical Layers
-      11. Define the Communication Protocol, Data Format between Layers
-      12. Design Exceptions and Exception Handling Mechanism
-      13. Naming Convention
+   - What is Software Architecture?
+      - software elements (modules)
+      - relations among them (connections and communication protocols)
+      - properties of both elements and relations (quality attributes)
+      - constraints
+   - Steps to define Architecture?
+      - Identify Stakeholders (to communicate with)
+      - Understand the Problem, Functional Requirements (solve a valid business problem or have a recognizable return on investment (ROI))
+      - Identify Design Elements and their Relationships (boundaries and context of the system).
+      - Evaluate the Architecture Design (Non-Functional Requirements, quality attributes, constraints)
+      - Prioritize quality attributes (trade-off analysis, suffer ones for others)
+      - Transform the Architecture Design (quality attributes oriented - optimization of solutions using various patterns)
+      - Document the results (to facilitate communication between stakeholders)
+   - Good Architecture principles?
+      - SOLID
+      - Separation of concerns (SoC): separate your application into different sections, and each section will address a separate concern.
+      - System Service Components should be business focused. Security, communications, or system services like logging, profiling, and configuration should be abstracted in the separate components
+      - Single Responsibility principle: Every module for a single functionality.
+      - Principle of Least Knowledge (Or Law of Demeter): An object should have limited knowledge about other objects
+      - DRY
+      - KISS
+      - Minimize upfront design: Only design what is necessary. YAGNI ("You ain’t gonna need it"). think Return for Investment (ROI)
+      - Composition over Inheritance while Reusing the Functionality
+      - Identify Components and Group them in Logical Layers
+      - Define the Communication Protocol, Data Format between Layers
+      - Design Exceptions and Exception Handling Mechanism
+      - Naming Convention
 8. [Patterns]()
-   1. Design Patterns that you know?
-      1. Creational (several patterns)
-      2. Structural (several patterns)
-      3. Behavioral (several patterns)
-      4. MV*
-      5. Flux/Redux
-   2. Describe the architecture and patterns of your current project, describe challenges?
-   3. JS module systems (ES6+ modules, CommonJS)
+   - Design Patterns that you know?
+      - Creational (several patterns)
+      - Structural (several patterns)
+      - Behavioral (several patterns)
+      - MV*
+      - Flux/Redux
+   - Describe the architecture and patterns of your current project, describe challenges?
+   - JS module systems (ES6+ modules, CommonJS)
 9. [Code quality]()
     1. tools and techniques for ensuring code quality
     2. test pyramid (All types of tests)
