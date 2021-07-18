@@ -1,5 +1,5 @@
-2. [Programming Paradigms]()
-3. [Communication Protocols]()
+1. [Programming Paradigms]()
+1. [Communication Protocols]()
 4. [Security Basics]()
 5. [Performance Optimizations]()
 6. [Web Application Design and Framework]()
