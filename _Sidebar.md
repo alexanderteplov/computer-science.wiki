@@ -1,5 +1,3 @@
-These comprehensive notes try to cover a wide area of computer science knowledge related to Front-end.
-
 <details>
    <summary>
       Programming Paradigms
@@ -43,7 +41,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Security Basics
    </summary>
 
-   - Man-in-the-Middle (MITM) Attacks)
+   - Man-in-the-Middle Attacks
    - OWASP Top 10
       - Injection
       - Broken Authentication
@@ -84,7 +82,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
 
 <details>
    <summary>
-      Web Application Design and Framework
+      Web App Design and Framework
    </summary>
 
    - SPA vs MPA pros/cons
@@ -109,7 +107,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
 
 <details>
    <summary>
-      React -OR- Angular framework deep dive
+      React framework deep dive
    </summary>
 
    - Good in ReactJS (hooks, benefits and weak sides)
