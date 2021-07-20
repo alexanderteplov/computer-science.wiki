@@ -22,6 +22,7 @@
       - streams, merging, writing declarative code, avoiding callback hell, threading and asynchronous mechanisms implementation, purity, etc.
       - Disadvantages, only hard debugging, making documentation, memory consumption, time to start, managing concurrency, data immutability required, Complexity of testing, learning curve
 </details>
+
 <details>
    <summary>
       Communication Protocols
