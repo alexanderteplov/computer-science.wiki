@@ -71,7 +71,7 @@
    - Performance measurement and profiling (Chrome Dev Tools, Lighthouse, PageSpeed)
    - Network optimizations (images, gzipping, bundling, etc)
    - Improving user perception with layout placeholders, async/defer for not blocking the browser.
-   - HTTP how web browsers load a web resources. lazy loading and resource pre-loading.
+   - HTTP how web browsers load web resources. lazy loading and resource pre-loading.
    - CPU bound operations optimizations
    - Web workers
    - Service workers
@@ -117,14 +117,14 @@
    - React application performance? Is there some way to measure the react component rendering time?
    - How to deal with JavaScript errors with React?
    - What do you know about React Context vs redux
-   - React Fiber, Concurrent Mode (for non technical person)
-   - React new features ?
-   - What is reconciliation algorithm, how does it work?
+   - React Fiber, Concurrent Mode (for non-technical person)
+   - React new features?
+   - What is a reconciliation algorithm, how does it work?
    - Redux benefits/drawbacks?
    - State management tools – how to organize the global state of the app without Redux (the hooks, unstated, mobx or Apollo).
    - What testing strategy do you use?
    - How do you handle component reuse?
-   - When do you use server side rendering and why?
+   - When do you use server-side rendering and why?
    - What state do you put where and why?
    - How do you avoid component duplication? (naming)
    - How do you handle branding/themes?
@@ -154,7 +154,7 @@
    - Good Architecture principles?
       - SOLID
       - Separation of concerns (SoC): separate your application into different sections, and each section will address a separate concern.
-      - System Service Components should be business focused. Security, communications, or system services like logging, profiling, and configuration should be abstracted in the separate components
+      - System Service Components should be business focused. Security, communications, or system services like logging, profiling, and configuration should be abstracted into the separate components
       - Single Responsibility principle: Every module for a single functionality.
       - Principle of Least Knowledge (Or Law of Demeter): An object should have limited knowledge about other objects
       - DRY
@@ -193,7 +193,7 @@
    - effective testing strategy for a simple project?
    - which code should be covered with unit tests
    - code coverage
-   - Unit tests (What is good unit test? (FIRST principles) understandable and readable, independent and isolated, repeatable and fast,  should be well structured)
+   - Unit tests (What is a good unit test? (FIRST principles) understandable and readable, independent and isolated, repeatable and fast,  should be well structured)
    - Integration Testing, Acceptance Testing, API testing, UI testing, e2e tests
    - TDD explanation
    - code smells
@@ -232,15 +232,15 @@
    </summary>
 
    - What is SDLC? Its phases? SDLC models? (Predictive vs Iterative vs Adaptive)
-   - What methodology was used on your most recent project? (Its ceremonies, roles, artifacts)
+   - What methodology was used on your most recent project? (Its ceremonies, roles, artefacts)
    - What Methodology will you choose for the new project?
    - Waterfall – stages, pros/cons
    - Agile explanation, manifesto pros/cons
    - SCRUM, roles, ceremonies
    - SCRUM - how to handle some nontrivial scenario (i.e. senior manager asks directly to do something -> only product owner can set up tasks, goals; critical issue before vacation -> check a process with PM, file a ticket, investigate, update the ticket with findings, delegate to the most experienced guy in that area).
    - Scrum teams are by definition cross-functional. How do you understand this term?
-   - What is the length of sprint in SCRUM?
-   - Do you have grooming sessions? What is the format and the outcome of those?
+   - What is the length of a sprint in SCRUM?
+   - Do you have grooming sessions? What are the format and the outcome of those?
    - Kanban explanation, pros/cons, when to use
    - Kanban metrics (e.g. WIP, average dashboard time, max parallel tickets on board, lead time vs cycle time)
    - User story DoR and DoD
@@ -255,7 +255,7 @@
    - Story Point - what for? (metrics Sprint Burndown, Velocity)
    - Story Point vs Hours pros/cons
    - Estimations techniques (story points, T-Shirt approach, Planning Poker, top-bottom, bottom-up, PERT, ….)
-   - Estimations in un-known position (unknown scope, unknown technology)
+   - Estimations in unknown position (unknown scope, unknown technology)
    - Explanation on what to do when the estimation is failed
    - Take risks into account? estimates multipliers (communication, bug fixing, additional effort on Accessibility, Tests, Cross-browser support, responsive/adaptive design, localization/globalization)
 </details>
@@ -270,12 +270,12 @@
    - Deal with arguing junior dev who don’t want to make boring tasks
    - Deal with low employee performance
    - Time management techniques
-   - Onboarding process and it goals. Best practices of onboarding for newcomers.
+   - Onboarding process and its goals. Best practices of onboarding for newcomers.
    - On-boarding documentation - description of the project, architecture, modules, not obvious solutions, installation process, CI/CD pipelines, branching strategies, environment(s), description of how to contribute and how to use the project.
    - How to handle conflicts inside the team
    - How to develop and mentor other team members
-   - How to decompose and assign tasks and how to manage situations when  less senior teammates want to get more and more complex tasks (i.e. assign a part of the task, control execution, create a separate task to get acquainted with a new technology)
-   - How do you interview candidate and define level
+   - How to decompose and assign tasks and how to manage situations when  less senior teammates want to get more and more complex tasks (i.e. assign a part of the task, control execution, create a separate task to get acquainted with new technology)
+   - How do you interview a candidate and define his level
    - Own recent failure and the way it was managed/handled.
    - Negotiations techniques
    - Effective meetings techniques (agenda, timeframe, discussion management, mfu)
