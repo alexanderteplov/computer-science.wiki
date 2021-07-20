@@ -46,7 +46,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Security Basics
       </summary>
 
-      - Man-in-the-Middle (MITM) Attacks)
+      - Man-in-the-Middle (MITM) Attacks
       - OWASP Top 10
          - Injection
          - Broken Authentication
