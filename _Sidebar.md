@@ -3,7 +3,7 @@
       Programming Paradigms
    </summary>
 
-   - [OOP principles, pros/cons](programming-paradigms/oop)
+   - [OOP principles, pros/cons](oop)
    - Functional programming pros/cons
       - Pure functions, side effects
       - Immutability
