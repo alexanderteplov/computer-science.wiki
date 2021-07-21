@@ -5,12 +5,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Programming Paradigms
    </summary>
 
-   - OOP principles, pros/cons
-      - Encapsulation
-      - Abstraction
-      - Inheritance
-      - Polymorphism
-      - Dependency injection
+   - [OOP principles, pros/cons](oop)
    - Functional programming pros/cons
       - Pure functions, side effects
       - Immutability
