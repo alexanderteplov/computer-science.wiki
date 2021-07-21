@@ -3,12 +3,7 @@
       Programming Paradigms
    </summary>
 
-   - OOP principles, pros/cons
-      - Encapsulation
-      - Abstraction
-      - Inheritance
-      - Polymorphism
-      - Dependency injection
+   - [OOP principles, pros/cons](programming-paradigms/oop.md)
    - Functional programming pros/cons
       - Pure functions, side effects
       - Immutability
