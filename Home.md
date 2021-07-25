@@ -6,8 +6,8 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    </summary>
 
    - [OOP principles, pros/cons](OOP)
-   - [Functional programming pros/cons](FP)
-   - Functional Programming vs OOP paradigms, composition over inheritance
+   - [Functional programming pros/cons](Functional-Programming)
+   - [Functional Programming vs OOP paradigms, composition over inheritance](Functional-Programming-vs-OOP)
    - Reactive programming (eg. RXJS) pros/cons
       - streams, merging, writing declarative code, avoiding callback hell, threading and asynchronous mechanisms implementation, purity, etc.
       - Disadvantages, only hard debugging, making documentation, memory consumption, time to start, managing concurrency, data immutability required, Complexity of testing, learning curve
