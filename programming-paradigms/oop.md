@@ -56,12 +56,12 @@
       Dependency injection, IoC
    </summary><br />
 
-   #Dependency injection
+   ### Dependency injection
 
    Direct instantiating object inside a class (e.g. in a constuctor) leads to tigh coupling and hard maintanance and better to be avoided.
    Instead we pass an object as an argument to a class method. The same time we lower coupling using an interface as a parameter type of this method.
 
-   #IoC
+   ### IoC
 
    Abbr IoC stands for inversion of control. This pattern includes dependency injection. A main idea is: code shoudn't decide when and where to instantiate objects. It's better to trust it to a controlling framework, a library or your dedicated module. Either of them is generally called container. So container plays controlling role: khows and care of objects life time, allocates and eliminates them.
 </details>
