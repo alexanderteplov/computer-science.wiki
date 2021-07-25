@@ -12,7 +12,8 @@
       Abstraction
    </summary><br />
 
-   The process of generalization (also modeling). We change a particular thing by its more general model. Allow us not to be coupled with implementation details, to use any implementation satisfying specific interface.
+   The process of generalization (also modeling). We change a
+   particular thing by its more general model. Allow us not to be coupled with implementation details, to use any implementation satisfying specific interface.
 
    An abstract class is a class with at least one abstract method. Abstract class's non-abstract methods can have implementations, but a class itself can't.
 

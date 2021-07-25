@@ -3,8 +3,8 @@
       Programming Paradigms
    </summary>
 
-   - [OOP principles, pros/cons](oop)
-   - [Functional programming pros/cons](fp)
+   - [OOP principles, pros/cons](OOP)
+   - [Functional programming pros/cons](FP)
    - Functional Programming vs OOP paradigms, composition over inheritance
    - Reactive programming (eg. RXJS) pros/cons
       - streams, merging, writing declarative code, avoiding callback hell, threading and asynchronous mechanisms implementation, purity, etc.

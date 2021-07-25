@@ -91,5 +91,6 @@
 
    Sometimes it's hard to read a multiply nested functions in a composition, so it's a bit more clear with the helpers like `compose`.
 
+
    A useful method for function composition is JavaScript is `reduceRight`.
 </details>
