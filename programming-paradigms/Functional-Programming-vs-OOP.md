@@ -30,4 +30,3 @@ Function composition is very similar to object composition and has its pros over
 *Links:*
    - [Composing Software: The Book](https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc)
    - [mostly-adequate-guide](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
-
