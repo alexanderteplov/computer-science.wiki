@@ -4,14 +4,7 @@
    </summary>
 
    - [OOP principles, pros/cons](oop)
-   - Functional programming pros/cons
-      - Pure functions, side effects
-      - Immutability
-      - Functions as first-class entities
-      - Functions composition
-      - High order functions
-      - Recursion
-      - Currying/Partial Application/Memoization
+   - [Functional programming pros/cons](fp)
    - Functional Programming vs OOP paradigms, composition over inheritance
    - Reactive programming (eg. RXJS) pros/cons
       - streams, merging, writing declarative code, avoiding callback hell, threading and asynchronous mechanisms implementation, purity, etc.
