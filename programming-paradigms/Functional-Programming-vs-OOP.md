@@ -26,7 +26,3 @@ Cons of inheritance:
 - **The gorilla/banana problem**: “…the problem with object-oriented languages is they’ve got all this implicit environment that they carry around with them. You wanted a banana but what you got was a gorilla holding the banana and the entire jungle.” ~ Joe Armstrong, “Coders at Work”
 
 Function composition is very similar to object composition and has its pros over inheritance.
-
-*Links:*
-   - [Composing Software: The Book](https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc)
-   - [mostly-adequate-guide](https://mostly-adequate.gitbook.io/mostly-adequate-guide/)
