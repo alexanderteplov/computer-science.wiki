@@ -16,12 +16,12 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Communication Protocols
    </summary>
 
-   - HTTP vs HTTP 2.0 advantages
-   - WebSockets vs Polling
-   - What is REST? Maturity levels.
-   - REST vs GraphQL pros/cons?
-   - HTTPS purpose
-   - API Documentation (Swagger, Open API, Postman)
+   - [HTTP (1.0,1.1,2,3), HTTPS](HTTP)
+   - [WebSockets vs Polling](WebSockets-vs-Pooling)
+   - [REST](REST)
+   - [API Documentation(Swagger, Open API, Postman)](API-Documentation)
+   - [IPC, RPC, JSON-RPC, gRPC (protobuf)](RPC)
+   - [GraphQL, RabbitMQ, pub/sub](Other-protocols)
 </details>
 
 <details>

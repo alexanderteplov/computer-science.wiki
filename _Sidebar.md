@@ -19,7 +19,7 @@
    - [REST](REST)
    - [API Documentation(Swagger, Open API, Postman)](API-Documentation)
    - [IPC, RPC, JSON-RPC, gRPC (protobuf)](RPC)
- - [GraphQL, RabbitMQ, pub/sub](Other-protocols)
+   - [GraphQL, RabbitMQ, pub/sub](Other-protocols)
 </details>
 
 <details>
