@@ -1,0 +1,106 @@
+<details>
+<summary>HTTP semantics</summary><br />
+
+### What can be controlled by HTTP?
+- #### Caching
+  How documents are cached can be controlled by HTTP. The server can instruct proxies and clients, about what to cache and for how long. The client can instruct intermediate cache proxies to ignore the stored document.
+- #### Relaxing the origin constraint
+  To prevent snooping and other privacy invasions, Web browsers enforce strict separation between Web sites. Only pages from the same origin can access all the information of a Web page. Though such constraint is a burden to the server, HTTP headers can relax this strict separation on the server side, allowing a document to become a patchwork of information sourced from different domains; there could even be security-related reasons to do so.
+- #### Authentication
+  Some pages may be protected so that only specific users can access them. Basic authentication may be provided by HTTP, either using the WWW-Authenticate and similar headers, or by setting a specific session using HTTP cookies.
+- #### Proxy and tunneling
+  Servers or clients are often located on intranets and hide their true IP address from other computers. HTTP requests then go through proxies to cross this network barrier. Not all proxies are HTTP proxies. The SOCKS protocol, for example, operates at a lower level. Other protocols, like ftp, can be handled by these proxies.
+- #### Sessions
+  Using HTTP cookies allows you to link requests with the state of the server. This creates sessions, despite basic HTTP being a state-less protocol. This is useful not only for e-commerce shopping baskets, but also for any site allowing user configuration of the output.
+
+<br />
+
+## Requests
+
+<br />
+
+![HTTP request](images/http_request.png)
+- An HTTP method, usually a verb like GET, POST or a noun like OPTIONS or HEAD that defines the operation the client wants to perform. Typically, a client wants to fetch a resource (using GET) or post the value of an HTML form (using POST), though more operations may be needed in other cases.
+- The path of the resource to fetch; the URL of the resource stripped from elements that are obvious from the context, for example without the protocol (http://), the domain (here, developer.mozilla.org), or the TCP port (here, 80).
+- The version of the HTTP protocol.
+- Optional headers that convey additional information for the servers.
+Or a body, for some methods like POST, similar to those in responses, which contain the resource sent.
+
+<br />
+
+## Responses
+
+<br />
+
+![HTTP response](images/http_response.png)
+- The version of the HTTP protocol they follow.
+- A status code, indicating if the request was successful, or not, and why.
+- A status message, a non-authoritative short description of the status code.
+- HTTP headers, like those for requests.
+- Optionally, a body containing the fetched resource.
+
+</details><br />
+
+<details>
+<summary>HTTP versions and its features</summary><br />
+
+### HTTP 0.9
+1991
+
+- Client-server, request-response protocol.
+- ASCII protocol, running over a TCP/IP link.
+- Designed to transfer hypertext documents (HTML).
+- **The connection between server and client is closed after every request.**
+
+
+### HTTP/1.0
+1995
+
+- Versioning information (HTTP/1.0) is now sent within each request
+- HTTP headers: both request and response may consist of multiple newline separated header fields.
+- Response object is prefixed with a response status code line.
+- Response object is not limited to plain HTML (thanks to the Content-Type header).
+- **The connection between server and client is closed after every request.**
+
+
+
+
+### HTTP/1.1
+1997
+
+- **A connection can be reused.**
+- Pipelining has been added, allowing to send a second request before the answer for the first one is fully transmitted.
+- Chunked responses (split into 256 bytes) are now also supported.
+- Additional cache control mechanisms have been introduced.
+- Content negotiation, including language, encoding, or type, has been introduced, and allows a client and a server to agree on the most adequate content to exchange.
+- Thanks to the Host header, the ability to host different domains at the same IP address now allows server colocation.
+
+
+### HTTP/2
+2015
+
+- It is a binary protocol rather than text.
+- It is a multiplexed protocol. Parallel requests can be handled over the same connection. Frames are part of streams, and streams are identified by a number. The stream number is present in each frame as a binary field. Streams allow matching requests to responses.
+- It compresses headers. As these are often similar among a set of requests.
+- Server push: mechanism, allowing the server to send the required resources before they are requested by the client. So by the time the browser finishes parsing HTML, the transfer of css or js would have already started or even completed.
+
+2016
+- Support of Alt-Svc allows the dissociation of the identification and the location of a given resource, allowing for a smarter CDN caching mechanism.
+- The introduction of Client-Hints allows the browser, or client, to proactively communicate information about its requirements, or hardware constraints, to the server.
+- The introduction of security-related prefixes in the Cookie header, now helps guarantee a secure cookie has not been altered.
+
+
+### HTTP/3
+upcoming
+
+- It is bilt over QUIC (Quick UDP Internet Connections). On the surface, QUIC is very similar to TCP+TLS+HTTP/2 implemented on UDP
+- Dramatically reduced connection establishment time
+- Improved congestion control
+- Multiplexing without head of line blocking
+- Forward error correction
+- Connection migration
+
+</details><br />
+
+*Links:*
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
