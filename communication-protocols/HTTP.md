@@ -112,6 +112,8 @@ HTTPS is an extention of the HTTP protocol built not over HTTP but with differen
 So despite its name we can't say TLS is a Transport layer protocol because it's a TCP who works at this layer. Rather TLS works at the layer 6 - Presentation Layer.
 So HTTPS in messages semantics is exactly the same as HTTP and can secure a connection thanks for usage of TLS.
 
+<br />
+
 ### HTTPS vs HTTP
 
 - HTTP lacks security mechanism to encrypt the data whereas HTTPS provides TLS Digital Certificate to secure the communication between server and client.
@@ -119,6 +121,8 @@ So HTTPS in messages semantics is exactly the same as HTTP and can secure a conn
 - HTTP by default operates on port 80 whereas HTTPS by default operates on port 443.
 - HTTP transfers data in plain text while HTTPS transfers data in cipher text (encrypt text).
 - HTTP is fast as compared to HTTPS because HTTPS consumes computation power to encrypt the communication channel.
+
+<br />
 
 ### TLS (Transport Layer Security)
 1999
@@ -133,7 +137,14 @@ Provides:
 1. *Integrity*
     - A mechanism to detect message tampering and forgery.
 
-Cipher trafic with
+#### Typical TLS handshake:
+- The handshake begins when a client connects to a TLS-enabled server requesting a secure connection and the client presents a list of supported cipher suites (ciphers and hash functions).
+- From this list, the server picks a cipher and hash function that it also supports and notifies the client of the decision.
+- The server usually then provides identification in the form of a digital certificate. The certificate contains the server name, the trusted certificate authority (CA) that vouches for the authenticity of the certificate, and the server's public encryption key.
+- The client confirms the validity of the certificate before proceeding.
+- To generate the session keys used for the secure connection, the client either:
+  - encrypts a random number (PreMasterSecret) with the server's public key and sends the result to the server (which only the server should be able to decrypt with its private key); both parties then use the random number to generate a unique session key for subsequent encryption and decryption of data during the session
+  - uses Diffie–Hellman key exchange to securely generate a random and unique session key for encryption and decryption that has the additional property of forward secrecy: if the server's private key is disclosed in future, it cannot be used to decrypt the current session, even if the session is intercepted and recorded by a third party.
 
 </details><br />
 
