@@ -1,5 +1,5 @@
 <details>
-<summary>HTTP semantics</summary><br />
+<summary>HTTP (Hyper Text Transfer Protocol)</summary><br />
 
 ### What can be controlled by HTTP?
 - #### Caching
@@ -102,5 +102,41 @@ upcoming
 
 </details><br />
 
+<details>
+<summary>HTTPS</summary><br />
+
+### HTTPS
+2000
+
+HTTPS is an extention of the HTTP protocol built not over HTTP but with different underlaying protocol. HTTP itself built over TCP, HTTPS - over TLS (Transoprt Layer Security) protocol, whick in its turn built over TCP.
+So despite its name we can't say TLS is a Transport layer protocol because it's a TCP who works at this layer. Rather TLS works at the layer 6 - Presentation Layer.
+So HTTPS in messages semantics is exactly the same as HTTP and can secure a connection thanks for usage of TLS.
+
+### HTTPS vs HTTP
+
+- HTTP lacks security mechanism to encrypt the data whereas HTTPS provides TLS Digital Certificate to secure the communication between server and client.
+- HTTP operates at Application Layer whereas HTTPS operates at Presentation Layer.
+- HTTP by default operates on port 80 whereas HTTPS by default operates on port 443.
+- HTTP transfers data in plain text while HTTPS transfers data in cipher text (encrypt text).
+- HTTP is fast as compared to HTTPS because HTTPS consumes computation power to encrypt the communication channel.
+
+### TLS (Transport Layer Security)
+1999
+
+Former SSL protocol. Is a result of standardizing of the proprietary SSL protocol by IETF.
+
+Provides:
+1. *Encryption*
+    - A mechanism to obfuscate what is sent from one host to another.
+1. *Authentication*
+    - A mechanism to verify the validity of provided identification material.
+1. *Integrity*
+    - A mechanism to detect message tampering and forgery.
+
+Cipher trafic with
+
+</details><br />
+
 *Links:*
-- https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+- [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
+- [TLS](https://hpbn.co/transport-layer-security-tls/)
