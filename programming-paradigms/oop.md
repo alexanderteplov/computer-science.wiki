@@ -29,11 +29,13 @@
    Is an ability of a class/object to take some properties from another class/object. In both classical OOP, and JS we can inherit a whole method. As for fields: in classical OOP, we can only inherit its name and type - in JS, we can inherit a field value in addition.
 
    Types:
+
    - single (superclass -> subclass)
    - multilevel (superclass -> subclass -> subsubclass)
    - hierarchical (superclass -> (subclass1  subclass2))
    - multiple ((superclass1  superclass2) -> subclass)
    - hybrid (mix of above)
+
 </details>
 
 <details>
@@ -57,12 +59,12 @@
       Dependency injection, IoC
    </summary><br />
 
-   ### Dependency injection
+### Dependency injection
 
    A direct instantiating object inside a class (e.g., in a constructor) leads to thigh coupling and hard maintenance and is better to be avoided.
    Instead, we pass an object as an argument to a class method. At the same time, we lower coupling using an interface as a parameter type of this method.
 
-   ### IoC
+### IoC
 
    Abbr IoC stands for inversion of control. This pattern includes dependency injection. The main idea is: code shouldn't decide when and where to instantiate objects. It's better to trust it to a controlling framework, a library, or your dedicated module. Either of them is generally called a container. So container plays a controlling role: knows and care of objects lifetime, allocates and eliminates them.
 </details>
