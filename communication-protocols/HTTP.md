@@ -154,6 +154,8 @@ Provides:
 
 #### Typical TLS handshake
 
+![TLS handshake](images/tls-handshake.svg)
+
 - The handshake begins when a client connects to a TLS-enabled server requesting a secure connection and the client presents a list of supported cipher suites (ciphers and hash functions).
 - From this list, the server picks a cipher and hash function that it also supports and notifies the client of the decision.
 - The server usually then provides identification in the form of a digital certificate. The certificate contains the server name, the trusted certificate authority (CA) that vouches for the authenticity of the certificate, and the server's public encryption key.
