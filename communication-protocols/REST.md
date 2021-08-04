@@ -52,6 +52,33 @@ OPTIONS, GET, HEAD
 
 Safe HTTP methods could be cashed (by browser, proxy, gateway server).
 
+## Contract First
+
+### Pros
+
+- parallel work
+- possible code generation (stubs, mocks)
+- higher level of abstraction, less implementation specific details
+- better design and easier code reusing
+
+### Cons
+
+- more effort on start
+- extra costs to maintaining and updating a contract
+
+## Code First
+
+### Pros
+
+- easy to get a contract with generation from code
+- auto sync between contract and code with contract generation
+
+### Cons
+
+- no parallel work
+- more chaotic contract
+- higher coupling with implementation details (programming language, platform)
+
 ## Links
 
 - [REST? Возьмите тупой JSON-RPC](https://habr.com/ru/post/441854/)
