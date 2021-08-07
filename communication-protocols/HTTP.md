@@ -154,7 +154,7 @@ Provides:
 
 #### Typical TLS handshake
 
-<img src="communication-protocols/images/tls-handshake.svg" width="400px" />
+<img src="communication-protocols/images/tls-handshake.svg" width="600px" />
 
 - The handshake begins when a client connects to a TLS-enabled server requesting a secure connection and the client presents a list of supported cipher suites (ciphers and hash functions).
 - From this list, the server picks a cipher and hash function that it also supports and notifies the client of the decision.
