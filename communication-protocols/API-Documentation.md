@@ -23,7 +23,7 @@ There are three primary areas in every OpenAPI document:
 
 ## Swagger
 
-Set of tool for work with OpenAPI.
+Set of tools for work with OpenAPI.
 
 ### Tools
 
@@ -40,3 +40,22 @@ Set of tool for work with OpenAPI.
 - API Mocking and Virtualization
 - API Governance
 - API Monitoring
+
+### Known limitations
+
+- Cannot be used for documenting APIs with one URL and one method (level 0 from the Richardson Maturity Model [HTTP](HTTP)), e.g., JSON-RPC
+
+## apiDoc
+
+It positions itself as *Inline Documentation for RESTful web APIs*. apiDoc creates documentation from API annotations in your source code.
+
+### Pros
+
+- It generates an API web page as structured documentation.
+- It supports versioning and comparison between versions.
+- You possibly may use it with JSON-RPC as well.
+
+### Cons
+
+- As far as I got from their presentation, support only *Code first* approach.
+- It's Less powerful than Swagger tools.
