@@ -29,7 +29,7 @@
 
 <br />
 
-![HTTP request](images/http_request.png)
+[[/images/http_request.png]]
 
 - An HTTP method, usually a verb like GET, POST or a noun like OPTIONS or HEAD that defines the operation the client wants to perform. Typically, a client wants to fetch a resource (using GET) or post the value of an HTML form (using POST), though more operations may be needed in other cases.
 - The path of the resource to fetch; the URL of the resource stripped from elements that are obvious from the context, for example without the protocol (http://), the domain (here, developer.mozilla.org), or the TCP port (here, 80).
@@ -43,7 +43,7 @@ Or a body, for some methods like POST, similar to those in responses, which cont
 
 <br />
 
-![HTTP response](images/http_response.png)
+[[/images/http_response.png]]
 
 - The version of the HTTP protocol they follow.
 - A status code, indicating if the request was successful, or not, and why.
@@ -154,7 +154,7 @@ Provides:
 
 #### Typical TLS handshake
 
-![TLS handshake](images/tls-handshake.svg)
+[[/images/tls-handshake.svg]]
 
 - The handshake begins when a client connects to a TLS-enabled server requesting a secure connection and the client presents a list of supported cipher suites (ciphers and hash functions).
 - From this list, the server picks a cipher and hash function that it also supports and notifies the client of the decision.
