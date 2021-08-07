@@ -11,7 +11,7 @@ WebSocket is a computer communication protocol which provides full-duplex commun
 
 The WebSocket protocol enables interaction between a client and a web server with lesser overheads, providing real-time data transfer from and to the server. WebSockets keeps the connection open, allowing messages to be passed back and forth between the client and the server. In this way, a two-way ongoing conversation can take place between the client and the server.
 
-<img src="communication-protocols/images/WebSocket-Handshake.png" width="200px" />
+<img src="communication-protocols/images/WebSocket-Handshake.png" width="400px" />
 
 ## Ajax Polling
 
