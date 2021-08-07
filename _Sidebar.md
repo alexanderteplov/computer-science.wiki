@@ -15,12 +15,14 @@
       Communication Protocols
    </summary>
 
+   - [OSI Model](OSI)
+   - [TCP and UDP](TCP-and-UDP)
    - [HTTP (1.0,1.1,2,3), HTTPS](HTTP)
    - [WebSockets vs Polling](WebSockets-vs-Pooling)
    - [REST](REST)
    - [API Documentation(Swagger, Open API, Postman)](API-Documentation)
    - [IPC, RPC, JSON-RPC, gRPC (protobuf)](RPC)
-   - [GraphQL, RabbitMQ, pub/sub](Other-protocols)
+   - [GraphQL](GraphQL)
 
 </details>
 

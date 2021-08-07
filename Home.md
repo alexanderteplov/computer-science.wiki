@@ -8,7 +8,8 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - [OOP principles, pros/cons](OOP)
    - [Functional programming pros/cons](Functional-Programming)
    - [Functional Programming vs OOP paradigms, composition over inheritance](Functional-Programming-vs-OOP)
-   - [Reactive programming (eg. RXJS) pros/cons](Reactive-Programming)
+   - [Reactive programming pros/cons](Reactive-Programming)
+
 </details>
 
 <details>
@@ -16,12 +17,15 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Communication Protocols
    </summary>
 
+   - [OSI Model](OSI)
+   - [TCP and UDP](TCP-and-UDP)
    - [HTTP (1.0,1.1,2,3), HTTPS](HTTP)
    - [WebSockets vs Polling](WebSockets-vs-Pooling)
    - [REST](REST)
    - [API Documentation(Swagger, Open API, Postman)](API-Documentation)
    - [IPC, RPC, JSON-RPC, gRPC (protobuf)](RPC)
-   - [GraphQL, RabbitMQ, pub/sub](Other-protocols)
+   - [GraphQL](GraphQL)
+
 </details>
 
 <details>
@@ -44,6 +48,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - Explain what is CORS and how it works?
    - Explain what is CSP (Content Security Policy)?
    - Auth Types that you know (JWT, Cookies, Http-only Cookies, OAuth, Basic, …)
+
 </details>
 
 <details>
@@ -66,6 +71,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - Memory leaks detection
    - V8 hidden classes and inline caching techniques
    - How Event Loop works, microtasks
+
 </details>
 
 <details>
@@ -91,6 +97,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - flexible/opinionated in project structure/configuration
    - ease of integration to existing apps (micro frontends-friendliness)
    - production case studies
+
 </details>
 
 <details>
@@ -119,6 +126,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - What approach for style scoping do you know?
    - How do you handle translations?
    - Hooks pros/cons?
+
 </details>
 
 <details>
@@ -153,6 +161,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       - Define the Communication Protocol, Data Format between Layers
       - Design Exceptions and Exception Handling Mechanism
       - Naming Convention
+
 </details>
 
 <details>
@@ -168,6 +177,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       - Flux/Redux
    - Describe the architecture and patterns of your current project, describe challenges?
    - JS module systems (ES6+ modules, CommonJS)
+
 </details>
 
 <details>
@@ -193,6 +203,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - Convincing the Customer to write unit-tests
    - Typescript advantages and disadvantages
    - Process of handling Technical Debt, tools for managing technical debt (ex. Sonar)
+
 </details>
 
 <details>
@@ -201,7 +212,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    </summary>
 
    - Describe your project CI/CD pipeline
-   - CI vs CD vs CD (https://www.atlassian.com/continuous-delivery/ci-vs-ci-vs-cd, https://youtu.be/aoMfbgF2D_4)
+   - CI vs CD vs CD (<https://www.atlassian.com/continuous-delivery/ci-vs-ci-vs-cd>, <https://youtu.be/aoMfbgF2D_4>)
    - How would you setup CI/CD on the next ideal project
    - Preparing pre-hooks, commit styles, CI/CD setup and configuration, linters rules
    - Branching Strategy types, their pros/cons (connection between branching strategy and development process, team size, project structure, available environments, large / small merges strategy, feature / protected branches)
@@ -212,6 +223,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       - Forking Workflow
    - release strategies (Blue/Green, rolling release, canary deployments)
    - Merge, Rebase, Interactive Rebase, Squash Rebase
+
 </details>
 
 <details>
@@ -233,6 +245,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - Kanban metrics (e.g. WIP, average dashboard time, max parallel tickets on board, lead time vs cycle time)
    - User story DoR and DoD
    - Extreme Programming best practices
+
 </details>
 
 <details>
@@ -246,6 +259,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - Estimations in unknown position (unknown scope, unknown technology)
    - Explanation on what to do when the estimation is failed
    - Take risks into account? estimates multipliers (communication, bug fixing, additional effort on Accessibility, Tests, Cross-browser support, responsive/adaptive design, localization/globalization)
+
 </details>
 
 <details>
@@ -267,4 +281,5 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - Own recent failure and the way it was managed/handled.
    - Negotiations techniques
    - Effective meetings techniques (agenda, timeframe, discussion management, mfu)
+
 </details>
