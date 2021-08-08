@@ -1,38 +1,55 @@
-## OSI (Open Systems Interconnection model)
+# OSI (Open Systems Interconnection model)
 
-### Layers
+## Layers
 
-7. ### Application
+<ol reversed>
+<li>
+<h3>Application</h3>
 
-    - Data
-    - High-level APIs, including resource sharing, remote file access
+- Data
+- High-level APIs, including resource sharing, remote file access
 
-6. ### Presentation
+</li>
+<li>
+<h3>Presentation</h3>
 
-    - Data
-    - Translation of data between a networking service and an application; including character encoding, data compression and encryption/decryption
+  - Data
+  - Translation of data between a networking service and an application; including character encoding, data compression, and encryption/decryption
 
-5. ### Session
+</li>
+<li>
+<h3>Session</h3>
 
-    - Data
-    - Managing communication sessions, i.e., continuous exchange of information in the form of multiple back-and-forth transmissions between two nodes
+  - Data
+  - Managing communication sessions, i.e., continuous exchange of information in the form of multiple back-and-forth transmissions between two nodes
 
-4. ### Transport
+<li>
+<h3>Transport</h3>
 
-    - Segment, Datagram
-    - Reliable transmission of data segments between points on a network, including segmentation, acknowledgment and multiplexing
+  - Segment, Datagram
+  - Reliable transmission of data segments between points on a network, including segmentation, acknowledgment, and multiplexing
 
-3. ### Network
+</li>
 
-    - Packet
-    - Structuring and managing a multi-node network, including addressing, routing and traffic control
+<li>
+<h3>Network</h3>
 
-2. ### Data link
+  - Packet
+  - Structuring and managing a multi-node network, including addressing, routing, and traffic control
 
-    - Frame
-    - Reliable transmission of data frames between two nodes connected by a physical layer
+</li>
+<li>
+<h3>Data</h3> link
 
-1. ### Physical
+  - Frame
+  - Reliable transmission of data frames between two nodes connected by a physical layer
 
-    - Bit, Symbol
-    - Transmission and reception of raw bit streams over a physical medium
+</li>
+<li>
+<h3>Physical</h3>
+
+  - Bit, Symbol
+  - Transmission and reception of raw bit streams over a physical medium
+
+</li>
+</ol>
