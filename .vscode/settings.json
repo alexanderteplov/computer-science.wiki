@@ -1,6 +1,8 @@
 {
   "cSpell.words": [
     "deduplication",
-    "deserialization"
+    "deserialization",
+    "unsanitized",
+    "untrusted"
   ]
 }
