@@ -1,4 +1,4 @@
-These comprehensive notes try to cover a wide area of computer science knowledge related to Front-end.
+These comprehensive notes try to cover a wide area of computer science knowledge related to the Front-end.
 
 <details>
    <summary>
@@ -18,6 +18,8 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    </summary>
 
    - [OSI Model](OSI)
+   - [ARP](ARP)
+   - [IP](IP)
    - [TCP and UDP](TCP-and-UDP)
    - [HTTP (1.0,1.1,2,3), HTTPS](HTTP)
    - [WebSockets vs Polling](WebSockets-vs-Pooling)
@@ -33,21 +35,12 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Security Basics
    </summary>
 
-   - Man-in-the-Middle Attacks
-   - OWASP Top 10
-      - Injection
-      - Broken Authentication
-      - Sensitive data exposure
-      - XML External Entities (XXE)
-      - Broken Access control
-      - Security misconfigurations
-      - Cross-Site Scripting (XSS) and how to protect from it
-      - Insecure Deserialization
-      - Using Components with known vulnerabilities
-      - Insufficient logging and monitoring
-   - Explain what is CORS and how it works?
-   - Explain what is CSP (Content Security Policy)?
-   - Auth Types that you know (JWT, Cookies, Http-only Cookies, OAuth, Basic, …)
+   - [Man-in-the-Middle Attacks](Man-in-the-Middle)
+   - [OWASP Top 10](OWASP)
+   - [CORS](CORS)
+   - [CSP](CSP)
+   - [Auth Types (JWT, Cookies, OAuth, Basic)](Auth-Types)
+   - [CSRF](CSRF)
 
 </details>
 

@@ -16,7 +16,7 @@
 ## XSS
 
 - **reflected** - a script is injected to URL or HTML form, a malicious link is often gotten from a trusted sender via email or messenger (server is unaware of filtering input)
-- **stored** - an application or API stores unsanitized user input that is viewed at a later time by another user or an administrator. Stored XSS is often considered a high or critical risk.
+- **stored** - an application or API stores unsanitized user input that is viewed at a later time by another user or an administrator. Stored XSS is often considered high or critical risk.
 - **DOM** - this kind of injection is very similar to the reflected, but instead of relying on server unawareness of filtering input, it exploits client-side not validated input
 
 ## *Links*

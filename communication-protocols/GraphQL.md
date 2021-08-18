@@ -12,8 +12,10 @@
 ## Known problems
 
 - **Authorization**. Not implemented from the box. It's not evident how to implement it properly. As for identification, JWT is a common choice.
-- **N+1 problem**. With nesting requests, may affect performance getting information by separate requests to the DB. To overcome, it may use the **DataLoader** utility. DataLoader batches requests and caches the results.
+- **N+1 problem**. With nesting, requests may affect performance getting information by separate requests to the DB. To overcome, it may use the **DataLoader** utility. DataLoader batches requests and caches the results.
 - **API complexity**. Bad GraphQL API is much worse than a bad REST API. It's a great effort to build a good one.
+- **Bundle size**. GraphQL requests include in the bundle.
+- **Versioning**. There is no out-of-the-box solution for it.
 
 ## Components of a GraphQL web service
 
