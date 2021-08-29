@@ -66,24 +66,14 @@
       Web App Design and Framework
    </summary>
 
-   - SPA vs MPA pros/cons
-   - SSR vs CSR pros/cons
-   - Micro-frontends, monorepos
-   - PWA (features list briefly)
-   - CSS methodologies: BEM, OOCSS, SMACSS, Atomic CSS, CSS-in-JS, CSS Modules
-   - Angular vs React vs etc how to choose next project framework?
-   - community, github stars, repos, forks, components
-   - documentation
-   - support, new versions
-   - popularity trends (npm, google, stackoverflow)
-   - learning curve
-   - features out of the box
-   - versions backward compatibility
-   - native/mobile apps support ?
-   - bundle size
-   - flexible/opinionated in project structure/configuration
-   - ease of integration to existing apps (micro frontends-friendliness)
-   - production case studies
+   - [SPA vs MPA pros/cons](SPA-vs-MPA)
+   - [SSR vs CSR pros/cons](SSR-vs-CSR)
+   - [Micro-frontends](Micro-frontends)
+   - [Monorepos](Monorepos)
+   - [PWA](PWA)
+   - [CSS methodologies](CSS-methodologies)
+   - [Angular vs React](Angular-vs-React)
+   - [How to choose next project framework?](Choice-of-framework)
 
 </details>
 
