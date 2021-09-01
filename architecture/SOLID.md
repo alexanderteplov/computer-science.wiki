@@ -14,7 +14,7 @@ All instances of a superclass can be substituted by instances of their subclasse
 
 So preconditions of a superclass can't be strengthened, and postconditions can't be weakened in a subclass.
 
-It's one of the most important reasons for thigh coupling.
+It's one of the most important reasons for tight coupling.
 
 ## I = Interface Segregation Principle
 
