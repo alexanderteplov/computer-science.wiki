@@ -113,33 +113,13 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Architecture
    </summary>
 
-   - What is Software Architecture?
-      - software elements (modules)
-      - relations among them (connections and communication protocols)
-      - properties of both elements and relations (quality attributes)
-      - constraints
-   - Steps to define Architecture?
-      - Identify Stakeholders (to communicate with)
-      - Understand the Problem, Functional Requirements (solve a valid business problem or have a recognizable return on investment (ROI))
-      - Identify Design Elements and their Relationships (boundaries and context of the system).
-      - Evaluate the Architecture Design (Non-Functional Requirements, quality attributes, constraints)
-      - Prioritize quality attributes (trade-off analysis, suffer ones for others)
-      - Transform the Architecture Design (quality attributes oriented - optimization of solutions using various patterns)
-      - Document the results (to facilitate communication between stakeholders)
-   - Good Architecture principles?
-      - SOLID
-      - Separation of concerns (SoC): separate your application into different sections, and each section will address a separate concern.
-      - System Service Components should be business focused. Security, communications, or system services like logging, profiling, and configuration should be abstracted into the separate components
-      - Single Responsibility principle: Every module for a single functionality.
-      - Principle of Least Knowledge (Or Law of Demeter): An object should have limited knowledge about other objects
-      - DRY
-      - KISS
-      - Minimize upfront design: Only design what is necessary. YAGNI ("You ain’t gonna need it"). think Return for Investment (ROI)
-      - Composition over Inheritance while Reusing the Functionality
-      - Identify Components and Group them in Logical Layers
-      - Define the Communication Protocol, Data Format between Layers
-      - Design Exceptions and Exception Handling Mechanism
-      - Naming Convention
+   - [What is Software Architecture?](architecture/Software-architecture)
+   - [SOLID](architecture/SOLID)
+   - [Separation of concerns](architecture/Separation-of-concerns)
+   - [Principle of Least Knowledge](architecture/Principle-of-Least-Knowledge)
+   - [DRY](architecture/DRY)
+   - [KISS](architecture/KISS)
+   - [YAGNI](architecture/YAGNI)
 
 </details>
 
