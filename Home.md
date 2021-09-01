@@ -113,7 +113,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Architecture
    </summary>
 
-   - [What is Software Architecture?](architecture/Software-architecture)
+   - [What is Software Architecture?](architecture/Software-architecture.md)
    - [SOLID](architecture/SOLID)
    - [Separation of concerns](architecture/Separation-of-concerns)
    - [Principle of Least Knowledge](architecture/Principle-of-Least-Knowledge)
