@@ -128,14 +128,9 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Patterns
    </summary>
 
-   - Design Patterns that you know?
-      - Creational (several patterns)
-      - Structural (several patterns)
-      - Behavioral (several patterns)
-      - MV*
-      - Flux/Redux
-   - Describe the architecture and patterns of your current project, describe challenges?
-   - JS module systems (ES6+ modules, CommonJS)
+   - [Design Patterns (by the Gang of Four)](GoF-Design-Patterns)
+   - [MV* patterns](MV*)
+   - [Flux/Redux](Flux-and-Redux)
 
 </details>
 

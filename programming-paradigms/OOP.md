@@ -68,3 +68,7 @@
 
    Abbr IoC stands for inversion of control. This pattern includes dependency injection. The main idea is: code shouldn't decide when and where to instantiate objects. It's better to trust it to a controlling framework, a library, or your dedicated module. Either of them is generally called a container. So container plays a controlling role: knows and care of objects lifetime, allocates and eliminates them.
 </details>
+
+## *Links*
+
+- [Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html)
