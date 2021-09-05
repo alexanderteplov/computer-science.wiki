@@ -31,3 +31,7 @@ If your module for establishing a database connection depends on a particular DB
 Both general and particular should depend on abstractions.
 
 (So, create an interface for DB drivers.)
+
+## *Links*
+
+- [Understanding SOLID Principles in JavaScript](https://hackernoon.com/understanding-solid-principles-in-javascript-w1cx3yrv)
