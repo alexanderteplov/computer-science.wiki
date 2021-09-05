@@ -137,24 +137,16 @@
       Code quality
    </summary>
 
-   - tools and techniques for ensuring code quality
-   - test pyramid (All types of tests)
-   - Unit Testing vs Integration Testing vs E2E Testing
-   - effective testing strategy for a simple project?
-   - which code should be covered with unit tests
-   - code coverage
-   - Unit tests (What is a good unit test? (FIRST principles) understandable and readable, independent and isolated, repeatable and fast,  should be well structured)
-   - Integration Testing, Acceptance Testing, API testing, UI testing, e2e tests
-   - TDD explanation
-   - code smells
-   - Code standards and lint rules
-   - complexity measurement (please check cyclomatic code complexity)
-   - common tools and metrics for measure code quality
-   - code review checklist that you follow?
-   - Code review (What to review and When to review, Code Duplication and how to deal with it)
-   - Convincing the Customer to write unit-tests
-   - Typescript advantages and disadvantages
-   - Process of handling Technical Debt, tools for managing technical debt (ex. Sonar)
+   - [Code quality](Code-quality)
+   - [Quality ladder](Quality-Ladder)
+   - [Technical debt](Technical-debt)
+   - [Common types of testing](Types-of-testing)
+   - [Testing pyramid](Testing-Pyramid)
+   - [F.I.R.S.T.](FIRST)
+   - [Test coverage](Test-coverage)
+   - [TDD vs BDD](TDD-vs-BDD)
+   - [Snapshot testing](Snapshot-testing)
+   - [Code smells](Code-smells)
 
 </details>
 
