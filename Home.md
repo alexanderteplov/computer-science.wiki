@@ -185,12 +185,10 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       Estimations
    </summary>
 
-   - Story Point - what for? (metrics Sprint Burndown, Velocity)
-   - Story Point vs Hours pros/cons
-   - Estimations techniques (story points, T-Shirt approach, Planning Poker, top-bottom, bottom-up, PERT, ….)
-   - Estimations in unknown position (unknown scope, unknown technology)
-   - Explanation on what to do when the estimation is failed
-   - Take risks into account? estimates multipliers (communication, bug fixing, additional effort on Accessibility, Tests, Cross-browser support, responsive/adaptive design, localization/globalization)
+   - [Estimation units](Estimation-units)
+   - [Estimations techniques](Estimations-techniques)
+   - [Pre-sales estimation](Pre-sales-estimation)
+   - [Unclear requirements](Unclear-requirements)
 
 </details>
 
