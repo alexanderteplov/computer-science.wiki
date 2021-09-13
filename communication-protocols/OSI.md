@@ -39,7 +39,7 @@
 
 </li>
 <li>
-<h3>Data</h3> link
+<h3>Data link</h3>
 
   - Frame
   - Reliable transmission of data frames between two nodes connected by a physical layer
@@ -49,7 +49,7 @@
 <h3>Physical</h3>
 
   - Bit, Symbol
-  - Transmission and reception of raw bit streams over a physical medium
+  - Transmission and reception of raw bitstreams over a physical medium
 
 </li>
 </ol>

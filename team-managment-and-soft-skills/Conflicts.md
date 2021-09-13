@@ -55,11 +55,11 @@ The person does not address the conflict, sidesteps, postpones, or simply withdr
 
 ### Smoothing (accommodating)
 
-Smoothing is accommodating the concerns of other people first of all, rather than one's own concerns.
+Smoothing is accommodating the concerns of other people first of all, rather than one's own concerns (appeasement of the aggressor in the Second World War context).
 
 ### Reframing
 
-Reframing is a way to capture what’s important to the speaker while leaving out what’s supposedly wrong with the other person (appeasement of the aggressor in the Second World War context).
+Reframing is a way to capture what’s important to the speaker while leaving out what’s supposedly wrong with the other person.
 
 ## *Links*
 

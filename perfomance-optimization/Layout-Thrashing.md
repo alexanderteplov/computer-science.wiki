@@ -1,7 +1,11 @@
 # Layout Thrashing
 
 A heavy layout process is a bad thing. A browser works in the following order:
-`JavaScript → Style → Layout → Paring → Composite Layers`
+
+```diagram
+JavaScript → Style → Layout → Painting → Composite Layers
+```
+
 The 'Style' is also known as a Render Tree construction.
 
 Avoid layout wherever possible. If within one Animation frame we change styles and then ask for them, a browser should do an extra layout. Doing it often (e.g., in a cycle or scroll) leads to an event called Layout Thrashing.

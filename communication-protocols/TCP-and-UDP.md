@@ -1,3 +1,5 @@
+# TCP vs UDP
+
 | property | TCP | UDP |
 |---|---|---|
 | Acronym for | Transmission Control Protocol | User Datagram Protocol or Universal Datagram Protocol |
@@ -8,7 +10,7 @@
 | Ordering of data packets | TCP rearranges data packets in the order specified. | UDP has no inherent order as all packets are independent of each other. If ordering is required, it has to be managed by the application layer. |
 | Speed of transfer | The speed for TCP is slower than UDP. | UDP is faster because error recovery is not attempted. It is a "best effort" protocol. |
 | Reliability | There is absolute guarantee that the data transferred remains intact and arrives in the same order in which it was sent. | There is no guarantee that the messages or packets sent would reach at all. |
-| Header | Size TCP header size is 20 bytes | UDP Header size is 8 bytes. |
+| Header | TCP header size is 20 bytes | UDP Header size is 8 bytes. |
 | Common Header Fields | Source port, Destination port, Check Sum | Source port, Destination port, Check Sum |
 | Streaming of data | Data is read as a byte stream, no distinguishing indications are transmitted to signal message (segment) boundaries. | Packets are sent individually and are checked for integrity only if they arrive. Packets have definite boundaries which are honored upon receipt, meaning a read operation at the receiver socket will yield an entire message as it was originally sent. |
 | Weight | TCP is heavy-weight. TCP requires three packets to set up a socket connection, before any user data can be sent. TCP handles reliability and congestion control. | UDP is lightweight. There is no ordering of messages, no tracking connections, etc. It is a small transport layer designed on top of IP. |

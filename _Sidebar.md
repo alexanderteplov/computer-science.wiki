@@ -36,6 +36,7 @@
 - [Layout thrashing](Layout-Thrashing)
 - [RAIL Model](RAIL)
 - [PRPL pattern](PRPL)
+- [Core Web Vitals (performance metrics)](Core-Web-Vitals)
 - [Performance measurement and profiling](Measurement-and-profiling)
 - [Network optimizations](Network)
 - [Web workers, Service workers, Worklets](Workers)
