@@ -110,6 +110,16 @@ These comprehensive notes try to cover a wide area of computer science knowledge
 
 <details>
    <summary>
+      JavaScript
+   </summary>
+
+   - [ECMAScript 2015 features](ES2015)
+   - [ECMAScript 2016+ features](ES2016+)
+
+</details>
+
+<details>
+   <summary>
       Architecture
    </summary>
 
