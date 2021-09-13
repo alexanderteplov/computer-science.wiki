@@ -31,6 +31,14 @@
 2. **State is Read-Only**. This makes it easier to debug and inspect your app's state as things change, as well as centralizing logic that needs to interact with the entire application.
 3. **Changes are Made with Pure Reducer Functions**.
 
+### Redux drawbacks
+
+1. It's, in a nutshell, a global variable, which follows the Singleton pattern and the God Object anti-pattern.
+2. It scales badly.
+3. It requires normalization to preserve performance at an appropriate level.
+4. A lot of boilerplate.
+5. Overhead for small apps.
+
 ## *Links*
 
 - [Flux. In-Depth Overview](https://facebook.github.io/flux/docs/in-depth-overview)

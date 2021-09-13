@@ -84,27 +84,12 @@ These comprehensive notes try to cover a wide area of computer science knowledge
       React framework deep dive
    </summary>
 
-   - Good in ReactJS (hooks, benefits and weak sides)
-   - React Hooks? explain why
-   - What are the common cases to use HOC?
-   - React meets the functional programming concepts?
-   - React application performance? Is there some way to measure the react component rendering time?
-   - How to deal with JavaScript errors with React?
-   - What do you know about React Context vs redux
-   - React Fiber, Concurrent Mode (for non-technical person)
-   - React new features?
-   - What is a reconciliation algorithm, how does it work?
-   - Redux benefits/drawbacks?
-   - State management tools – how to organize the global state of the app without Redux (the hooks, unstated, mobx or Apollo).
-   - What testing strategy do you use?
-   - How do you handle component reuse?
-   - When do you use server-side rendering and why?
-   - What state do you put where and why?
-   - How do you avoid component duplication? (naming)
-   - How do you handle branding/themes?
-   - What approach for style scoping do you know?
-   - How do you handle translations?
-   - Hooks pros/cons?
+   - [React Lifecycle](Lifecycle)
+   - [React Patterns](React-Patterns)
+   - [State management with React](State-management)
+   - [React Reconciliation algorithm](Reconciliation)
+   - [React Fiber](React-Fiber)
+   - [React application performance](React-app-performance)
 
 </details>
 
