@@ -168,7 +168,7 @@ These comprehensive notes try to cover a wide area of computer science knowledge
    - [SDLC](SDLC)
    - [Agile Manifesto](Agile)
    - [DoD and DoR](DoD-and-DoR)
-   - [Waterfall][Waterfall]
+   - [Waterfall](Waterfall)
    - [Kanban](Kanban)
    - [SCRUM](SCRUM)
    - [Extreme Programming](Extreme-Programming)
