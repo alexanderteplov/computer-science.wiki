@@ -17,7 +17,7 @@ Pure functions are idempotent functions without side effects. The purity simplif
 
 ### Referential transparency
 
-is a property of an expression to stay the same after replacing it with its corresponding value (and vise-versa). Pure functions are always referentially transparent, and we can easily replace them with their output.
+is a property of an expression to stay the same after replacing it with its corresponding value (and vice-versa). Pure functions are always referentially transparent, and we can easily replace them with their output.
 
 ## Immutability
 
@@ -29,11 +29,11 @@ The state of an object consists of two parts: its fields (shape/type) and its va
 
 ### Strong immutability
 
-In contrast, strong immutability means the impossibility of changing anything about an object's state, neither fields nor values. In JavaScript, under the hood, e.g., strings are strongly immutable (but in the language user's point of view, all the primitives in JS are weakly immutable since you do not force them to strong immutability with the const keyword).
+In contrast, strong immutability means the impossibility of changing anything about an object's state, neither fields nor values. In JavaScript, under the hood, e.g., strings are strongly immutable (but in the language user's point of view, all the primitives in JS are weakly immutable till you do not force them to strong immutability with the const keyword).
 
 ## Functions as first-class entities
 
-First class entities refers to first class citizens. So functions may be treated as any other regular programming objects: may be stored in variables, passed as an argument to a function, returned from a function.
+First-class entities refer to first-class citizens. So functions may be treated as any other regular programming objects: may be stored in variables, passed as an argument to a function, returned from a function.
 
 ## High order functions
 
@@ -43,7 +43,7 @@ Functions which takes another function(s) as an argument, return function(s), or
 
 ### Recursion
 
-The process of repeatedly calling function itself is called recursion and such a function called recursive.
+The process of repeatedly calling the function itself is called recursion and such a function is called recursive.
 
 ### Tailed recursion
 
@@ -69,7 +69,7 @@ f(x,y) -> g(x)(y)
 
 ### Partial application
 
-is a process of creating a function from curried function by passing an argument to it and storing the result in a variable.
+is a process of creating a function from a curried function by passing an argument to it and storing the result in a variable.
 
 ```
 h(x) = g(x)(a)
@@ -79,7 +79,7 @@ h(x) = g(x)(a)
 
 is a mechanism for combining functions, in which the output of each function is passed into the next one, and the output of the last function is the final result.
 
-Sometimes it's hard to read a multiply nested functions in a composition, so it's a bit more clear with the helpers like `compose`.
+Sometimes it's hard to read multiply nested functions in a composition, so it's a bit more clear with the helpers like `compose`.
 
 A useful method for function composition in JavaScript is `reduceRight`.
 
