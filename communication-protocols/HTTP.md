@@ -18,7 +18,7 @@
 
 - #### Proxy and tunneling
 
-  Servers or clients are often located on intranets and hide their true IP address from other computers. HTTP requests then go through proxies to cross this network barrier. Not all proxies are HTTP proxies. The SOCKS protocol, for example, operates at a lower level. Other protocols, like FTP, can be handled by these proxies.
+  Servers or clients are often located on intranets and hide their true IP addresses from other computers. HTTP requests then go through proxies to cross this network barrier. Not all proxies are HTTP proxies. The SOCKS protocol, for example, operates at a lower level. Other protocols, like FTP, can be handled by these proxies.
 
 - #### Sessions
 
@@ -29,7 +29,7 @@
 <img src="communication-protocols/images/http_request.png" />
 
 - An HTTP method, usually a verb like GET, POST or a noun like OPTIONS or HEAD that defines the operation the client wants to perform. Typically, a client wants to fetch a resource (using GET) or post the value of an HTML form (using POST), though more operations may be needed in other cases.
-- The path of the resource to fetch; the URL of the resource stripped from elements that are obvious from the context, for example, without the protocol (http://), the domain (here, developer.mozilla.org), or the TCP port (here, 80).
+- The path of the resource to fetch; the URL of the resource stripped from elements that are obvious from the context, for example, without the protocol (HTTP://), the domain (here, developer.mozilla.org), or the TCP port (here, 80).
 - The version of the HTTP protocol.
 - Optional headers that convey additional information for the servers.
 Or a body, for some methods like POST, similar to those in responses, which contain the resource sent.
@@ -44,7 +44,7 @@ Or a body, for some methods like POST, similar to those in responses, which cont
 - HTTP headers, like those for requests.
 - Optionally, a body containing the fetched resource.
 
-## HTTP versions and its features
+## HTTP versions and their features
 
 ### HTTP 0.9
 
@@ -71,6 +71,7 @@ Or a body, for some methods like POST, similar to those in responses, which cont
 
 - **A connection can be reused.**
 - Pipelining has been added, allowing to send a second request before the answer for the first one is fully transmitted.
+- An average limitation (depends on browser) is a maximum of **6 simultaneously connections per server**.
 - Chunked responses (split into 256 bytes) are now also supported.
 - Additional cache control mechanisms have been introduced.
 - Content negotiation, including language, encoding, or type, has been introduced and allows a client and a server to agree on the most adequate content to exchange.
@@ -82,6 +83,7 @@ Or a body, for some methods like POST, similar to those in responses, which cont
 
 - It is a binary protocol rather than text.
 - It is a multiplexed protocol. Parallel requests can be handled over the same connection. Frames are part of streams, and streams are identified by a number. The stream number is present in each frame as a binary field. Streams allow matching requests to responses.
+- Due to multiplexing only **1 connection per server** is allowed.
 - It compresses headers. As these are often similar among a set of requests.
 - Server push: mechanism, allowing the server to send the required resources before they are requested by the client. So by the time the browser finishes parsing HTML, the transfer of CSS or js would have already started or even completed.
 
@@ -122,7 +124,7 @@ So HTTPS in messages semantics is exactly the same as HTTP and can secure a conn
 
 1999
 
-Former SSL protocol. Is a result of standardizing of the proprietary SSL protocol by IETF.
+Former SSL protocol. Is a result of standardizing the proprietary SSL protocol by IETF.
 
 Provides:
 
@@ -137,8 +139,8 @@ Provides:
 
 <img src="communication-protocols/images/tls-handshake.svg" width="700px" />
 
-- The handshake begins when a client connects to a TLS-enabled server requesting a secure connection, and the client presents a list of supported cipher suites (ciphers and hash functions).
-- From this list, the server picks a cipher and hash function that it also supports and notifies the client of the decision.
+- The handshake begins when a client connects to a TLS-enabled server requesting a secure connection, and the client presents a list of supported cypher suites (cyphers and hash functions).
+- From this list, the server picks a cypher and hash function that also supports and notifies the client of the decision.
 - The server usually then provides identification in the form of a digital certificate. The certificate contains the server name, the trusted certificate authority (CA) that vouches for the authenticity of the certificate, and the server's public encryption key.
 - The client confirms the validity of the certificate before proceeding.
 - To generate the session keys used for the secure connection, the client either:
