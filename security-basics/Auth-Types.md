@@ -65,7 +65,7 @@ Cookies today aren't indeed to be used as storage. For this purpose, there are W
 Cookies are pretty simple in usage.
 
 1. **Server** sets cookie with one or more `Set-Cookie` headers.
-1. **Browser** stores cookie and provide future requests to the same server with `Cookie` header containing this cookie, until it expire.
+1. **Browser** stores cookie and provide future requests to the same server with `Cookie` header containing this cookie, until it expires.
 
 ### Set-cookie attributes
 
@@ -76,9 +76,9 @@ Cookies are pretty simple in usage.
 - **Secure** - only for `https:` requests (except on localhost)
 - **HttpOnly** - with no access for the client's JavaScript to this cookie
 - **SameSite** - controls whether a cookie is sent with cross-origin requests
-  - *Strict* - cookie is sent only for the same-site requests
-  - *Lax* - default, is sent when a user is navigating to the origin site from an external site, and isn't sent for other cross-origin requests
-  - *None* - cookie is sent for the both same-site and cross-origin requests, only works with the `Secure` attribute
+  - *Strict* - a cookie is sent only for the same-site requests
+  - *Lax* - default, is sent when a user is navigating to the origin site from an external site and isn't sent for other cross-origin requests
+  - *None* - a cookie is sent for both same-site and cross-origin requests, only works with the `Secure` attribute
 
 ### Attributes protection against attacks
 
