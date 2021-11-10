@@ -2,7 +2,7 @@
 
 ## The render process
 
-1. **Browser** requests and downloads HTML, parses it and **builds DOM** (Document Object Model). The first response packet will be 14Kb (an each next will be doubled until a predetermined threshold is reached, or congestion is experienced). Parsing process involves:
+1. **Browser** requests and downloads HTML, parses it and **builds DOM** (Document Object Model). The first response packet will be 14Kb (each next will be doubled until a predetermined threshold is reached, or congestion is experienced). The parsing process involves:
    - reading bytes from a stream
    - converting bytes to characters
    - characters to tokens (consider them as tags)
@@ -15,7 +15,7 @@
 3. Other processes:
    - **JavaScript compilation** (JavaScript is interpreted, compiled, parsed and executed)
    - **Building the Accessibility Tree**
-   - Other assets are downloading. They may be blocking (as fonts in some cases) or non blocking
+   - Other assets are downloading. They may be blocking (as fonts in some cases) or non-blocking
 4. Combining the DOM and CSSOM into a **Render tree**.
 5. **Layout/Reflow** is a process of calculation of the size and position of every object on the page.
 6. **Paint** is a rasterization phase with drawing pixels to the display.
@@ -78,19 +78,19 @@ HTML, CSS, JS, sometimes fonts.
 - preload
   - useful for resources required almost immediately, might be implemented either as a 'push' or as a 'preload' itself (on a server)
   - mandatory for a browser
-  - don't execute scripts, apply css, etc.
+  - don't execute scripts, apply CSS, etc.
 - prefetch
   - useful for anything that can be downloaded later
   - optional for a browser
-  - don't execute scripts, apply css, etc.
+  - don't execute scripts, apply CSS, etc.
 - preconnect
-  - establish a connection to reduce number of roundtrips
+  - establish a connection to reduce the number of roundtrips
   - optional for a browser
 - dns-prefetch
   - is exactly the thing it sounds as (is a part of 'preconnect')
   - optional for a browser
 - prerender
-  - downloads url and renders it
+  - downloads URL and renders it
   - optional for a browser
 
 ### Ways to preload resources
