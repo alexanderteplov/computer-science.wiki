@@ -10,10 +10,10 @@ Synchronous requests are client blocking when asynchronous aren't.
 ## Sequence of events
 
 1. The client calls the client stub. The call is a local procedure call, with parameters pushed onto the stack in the normal way.
-1. The client stub packs the parameters into a message and makes a system call to send the message. Packing the parameters is called marshalling.
+1. The client stub packs the parameters into a message and makes a system call to send the message. Packing the parameters is called **marshalling**.
 1. The client's local operating system sends the message from the client machine to the server machine.
 1. The local operating system on the server machine passes the incoming packets to the server stub.
-1. The server stub unpacks the parameters from the message. Unpacking the parameters is called unmarshalling.
+1. The server stub unpacks the parameters from the message. Unpacking the parameters is called **unmarshalling**.
 1. Finally, the server stub calls the server procedure. The reply traces the same steps in the reverse direction.
 
 ## Examples
