@@ -2,7 +2,7 @@
 
 - Use **Search Console**'s new Core Web Vitals report to identify groups of pages that require attention (based on the field data).
 - Once you've identified pages that need work, use **PageSpeed Insights** (powered by Lighthouse and Chrome UX Report) to diagnose lab and field issues on a page. PageSpeed Insights (PSI) is available via Search Console or you can enter a URL on PSI directly.
-- Ready to optimize your site locally in the lab? Use **Lighthouse** and **Chrome DevTools** to measure Core Web Vitals and get actionable guidance on exactly what to fix. The Web Vitals Chrome extension can give you a real-time view of metrics on desktop.
+- Ready to optimize your site locally in the lab? Use **Lighthouse** and **Chrome DevTools** to measure Core Web Vitals and get actionable guidance on exactly what to fix. The Web Vitals Chrome extension can give you a real-time view of metrics on a desktop.
 
 **Lab tools** provide insight into how a potential user will likely experience your website and offer reproducible results for debugging. **Field tools** provide insight into how your real users are experiencing your website; this type of measurement is often called Real User Monitoring (RUM).
 
