@@ -44,7 +44,7 @@ Or be represented as in this simplified diagram:
 ## How it works
 
 1. First, the browser queues scripts from `<script>` or `<link>` tags in the Task queue. Then starts to execute them one by one. Any function it meets during execution is placed into the Call Stack and removed from it after reaching either the return statement or their end.
-2. Any callback met here, such as `setTimeout` callback or user input handler, browser queues into an according to the Task Queue. Any Promise met the browser queues into Microtasks Queue. And call of the `requestAnimationFrame` - into RequestAnimationFrame task Queue.
+2. Any callback met here, such as `setTimeout` callback or user input handler, browser queues into an according Task Queue. Any Promise met the browser queues into Microtasks Queue. And call of the `requestAnimationFrame` - into RequestAnimationFrame task Queue.
 3. After the Call Stack has been emptied the browser pop one task from a Task Queue. There works a FIFO rule within some particular Task Queue but the browser can choose the next Task Queue in any order. Then, the browser executes a task the same way as with the script above (at 1.). It queues anything needed as in 2.
 4. If the Microtask Queue is not empty, the browser will empty it executing microtasks one by one, after any finished task.
 5. The browser idles for a while.
