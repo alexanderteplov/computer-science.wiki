@@ -4,7 +4,7 @@
 
 Web workers can be used to offload pretty much any heavy processing from the main thread. A great example is the image processing web application, Squoosh, which uses web workers to handle image manipulation tasks, leaving the main thread available for the user to interact with the application without interruption.
 
-You can't directly manipulate the DOM from inside a worker, or use some default methods and properties of the window object. E.g., localStorage, sessionStorage. But you can use a large number of items available under window, including WebSockets, and data storage mechanisms like IndexedDB.
+You can't directly manipulate the DOM from inside a worker, or use some default methods and properties of the window object. E.g., localStorage, sessionStorage. But you can use a large number of items available under the window, including WebSockets, and data storage mechanisms like IndexedDB.
 
 Web workers are created using the Web Workers API. After creating a dedicated Javascript file for our worker, we can add it as a new Worker.
 
@@ -47,7 +47,7 @@ self.onmessage = function(e) {
 
 ## Service workers
 
-Service workers are a type of worker that serve the explicit purpose of being a proxy between the browser and the network and/or cache.
+Service workers are a type of workers that serve the explicit purpose of being a proxy between the browser and the network and/or cache.
 
 They are designed to be fully **async**; as a consequence, APIs such as synchronous XHR and Web Storage can't be used inside a service worker.
 
@@ -88,7 +88,7 @@ Once intercepted, a service worker can, for example, respond by returning a docu
 
 ## Worklets
 
-Worklets are a very lightweight, highly specific, worker. They enable us as developers to hook into various parts of the browser’s rendering process.
+Worklets are very lightweight, highly specific, workers. They enable us as developers to hook into various parts of the browser’s rendering process.
 
 The Paint Worklet allows us to create custom images that can be applied anywhere CSS expects an image, for example as a value to the background-image property.
 
@@ -100,7 +100,7 @@ To create a worklet, as with all workers, we register it in our main javascript 
 CSS.paintWorklet.addModule('myWorklet.js');
 ```
 
-In our worklet file, we can create the custom image. The paint method works very similarly to the Canvas API. Here’s an example of a simple black-to-white gradient.
+In our worklet file, we can create a custom image. The paint method works very similarly to the Canvas API. Here’s an example of a simple black-to-white gradient.
 
 ```javaScript
 /* myWorklet.js */
