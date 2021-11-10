@@ -1,10 +1,10 @@
 # REST (REpresentational State Transfer)
 
-REST is a software architectural style which defines constrains for organizing web systems.
+REST is a software architectural style that defines constraints for organizing web systems.
 
-## REST constrains (defines RESTfull services)
+## REST constraints (defines RESTfull services)
 
-- Client–server architecture
+- Client-server architecture
 - Statelessness
 - Cacheability
 - Layered system
@@ -15,23 +15,23 @@ REST is a software architectural style which defines constrains for organizing w
 
 1. ### Level 0
 
-    One url, one method
+    One URL, one method
 
 2. ### Level 1 - Resources
 
-    Multiple urls (resources), one method
+    Multiple URLs (resources), one method
 
 3. ### Level 2 - HTTP Verbs
 
-    Multiple urls, multiple methods (HTTP Verbs, HTTP semantic methods)
+    Multiple URLs, multiple methods (HTTP Verbs, HTTP semantic methods)
 
 4. ### Level 3 - Hypermedia Controls or HATEOAS (Hypertext As The Engine Of Application State)
 
-    All from level 2, plus an ability API of self-documenting (GET requests can return a list of urls with possible actions)
+    All from level 2, plus an ability API of self-documenting (GET requests can return a list of URLs with possible actions)
 
 ## CRUD
 
-There is a popular mapping of a general computer science operations (mostly applicable to databases) to HTTP methods.
+There is a popular mapping of general computer science operations (mostly applicable to databases) to HTTP methods.
 
 | CRUD | HTTP Verb |
 |---|---|
@@ -40,7 +40,7 @@ There is a popular mapping of a general computer science operations (mostly appl
 | UPDATE | PUT |
 | DELETE | DELETE |
 
-In this set of method POST semantically differs from others in IETF specification, so we can meet an approach of usage PUT as CREATE too.
+In this set of methods POST semantically differs from others in IETF specification, so we can meet an approach of usage PUT as CREATE too.
 
 ### Idempotent HTTP methods
 
@@ -58,7 +58,7 @@ Safe HTTP methods could be cashed (by browser, proxy, gateway server).
 
 - parallel work
 - possible code generation (stubs, mocks)
-- higher level of abstraction, less implementation specific details
+- higher level of abstraction, less implementation-specific details
 - better design and easier code reusing
 
 ### Cons
@@ -71,7 +71,7 @@ Safe HTTP methods could be cashed (by browser, proxy, gateway server).
 ### Pros
 
 - easy to get a contract with generation from code
-- auto sync between contract and code with contract generation
+- auto-sync between contract and code with contract generation
 
 ### Cons
 
