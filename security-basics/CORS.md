@@ -4,11 +4,11 @@ First, start from the same-origin policy.
 
 ## Same-Origin Policy
 
-The same-origin policy is a security mechanism that generally restricts how a script (javaScript) on some web-page (one origin) can interact with a different web-page (another origin).
+The same-origin policy is a security mechanism that generally restricts how a script (javaScript) on some web page (one origin) can interact with a different web page (another origin).
 
-The origin is a combination of a protocol, host and port of a web-page url. The same origin means: identical protocol (e.g., *https*), identical host (e.g. *mail.google.com*), and identical port (e.g. *80*).
+The origin is a combination of a protocol, host and port of a web-page URL. The same-origin means: identical protocol (e.g., *https*), identical host (e.g. *mail.google.com*), and identical port (e.g. *80*).
 
-The same-origin policy is oriented mostly against embedding legal web-pages into criminal's web-pages, making fake banking sites, for example. Legal sites may be totally mocked (e.g., via iframe) or some its functionality may be borrowed with help of hidden elements, like buttons, forms.
+The same-origin policy is oriented mostly against embedding legal web pages into criminals' web pages, making fake banking sites, for example. Legal sites may be totally mocked (e.g., via iframe) or some of their functionality may be borrowed with help of hidden elements, like buttons, forms.
 
 The same-origin policy doesn't prevent embedding cross-origin scripts, images, forms, iframes. It only will be forbidden by default for any script on a web page to read any cross-origin resources such as iframe (data from it), image (loading to a canvas or background) and to make requests to cross-origin APIs.
 
@@ -16,13 +16,13 @@ The protection of something like malicious image src attribute is not a same-ori
 
 ## CORS as a way to lose same-origin restrictions
 
-To say a browser not to limit scripts on particular or any web-pages in communications with cross-origin APIs CORS mechanism was introduced. So, CORS is only a (relatively) safe method to workaround with same-origin policy.
+To say a browser not to limit scripts on particular or any web pages in communications with cross-origin APIs CORS mechanism was introduced. So, CORS is only a (relatively) safe method to workaround with the same-origin policy.
 
 CORS mostly is represented by the group of headers sent by either server or browser.
 
-## Server side
+## Server-side
 
-It's always a server who sets up and controls CORS. Browser only automatically checks CORS settings.
+It's always a server that sets up and controls CORS. Browser only automatically checks CORS settings.
 
 ### Headers
 
@@ -39,7 +39,7 @@ All cross-origin requests may be divided into two groups.
 
 ### Simple cross-origin requests
 
-They should satisfy following conditions.
+They should satisfy the following conditions.
 
 1. Allowed methods:
    - **GET**
