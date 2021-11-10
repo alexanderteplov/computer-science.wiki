@@ -7,7 +7,7 @@
    - converting bytes to characters
    - characters to tokens (consider them as tags)
    - tokens to nodes (JS objects)
-   - nodes to DOM (linking nodes to become a tree)<br/><br/>
+   - nodes to DOM (linking nodes to become a tree)<br/>
 In short:
   `Bytes → characters → tokens → nodes → object model`
 2. Whenever **browser** discovers links to CSS during the parsing of HTML page it requests and downloads this CSS, parses it and **builds CSSOM** (CSS Object Model) the same way as with an HTML:
