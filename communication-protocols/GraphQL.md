@@ -22,11 +22,11 @@
 1. Network transport system. The most often (and best provided with tools) it's the HTTPS.
 2. Network server. Mostly it's an HTTP server, and the most common is Express (e.g., Apollo Server uses it).
 3. GraphQL server. All customs servers are built over the original GraphQL.js Server. Example: Apollo Server.
-4. GraphQL client. You may not use any of a client and send all the queries and mutations by hand, but it's a pain. The most known and rich with features clients are Relay and Apollo Client.
+4. GraphQL client. You may not use any of a client and send all the queries and mutations by hand, but it's a pain. The most known and feature-rich clients are Relay and Apollo Client.
 
 ## Terms
 
-- **Types** - the way GraphQL describes any entities as objects in its own Type language. It gives as: scalar, enumeration, lists, union and input types, interfaces. And two special types: Query and Mutation types.
+- **Types** - the way GraphQL describes any entities as objects in its own Type language. It gives us: scalar, enumeration, lists, union and input types, interfaces. And two special types: Query and Mutation types.
 - **Queries** - messages from a client to a server to ask about information. A client specifies fields it wants, their hierarchy, and values. For example: `query {  stuff {    eggs    shirt    pizza  }}`.
 - **Mutations** - another type of messages from a client to a server. Unlike queries, they aren't for asking about information but for making changes, mutations (in a DB, cache, or anywhere).
 - **Resolvers** - they are functions matching fields described in a query with someplace and a way to get them (e.g., make an SQL request to a DB). Or the same way deal with mutations received from a client.
@@ -35,7 +35,7 @@
 ## Good client features
 
 - Dealing with a network (handling requests)
-- Storing data and access them
+- Storing data and accessing them
 - Normalizing data keeping in a store (for deduplication and atomic usage)
 - Pub/sub mechanism for synchronization data between a store and interface components
 - Immediate applying changes to an interface with restoring previous when failed
