@@ -21,13 +21,13 @@
 <h3>Session</h3>
 
   - Data
-  - Managing communication sessions, i.e., continuous exchange of information in the form of multiple back-and-forth transmissions between two nodes
+  - Managing communication sessions, i.e., a continuous exchange of information in the form of multiple back-and-forth transmissions between two nodes
 
 <li>
 <h3>Transport</h3>
 
   - Segment, Datagram
-  - Reliable transmission of data segments between points on a network, including segmentation, acknowledgment, and multiplexing
+  - Reliable transmission of data segments between points on a network, including segmentation, acknowledgement, and multiplexing
 
 </li>
 
