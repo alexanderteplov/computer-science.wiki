@@ -2,7 +2,7 @@
 
 ## OpenAPI
 
-The OpenAPI Specification is a standard format to define structure and syntax REST APIs. OpenAPI documents are both machine and human-readable, which enables anyone to easily determine how each API works. Engineers building APIs can use APIs to plan and design servers, generate code, and implement contract testing. Former Swagger specification.
+The OpenAPI Specification is a standard format to define structure and syntax REST APIs. OpenAPI documents are both machine and human-readable, which enables anyone to easily determine how each API works. Engineers building APIs can use APIs to plan and design servers, generate code and implement contract testing. Former Swagger specification.
 
 ### Pros
 
@@ -57,7 +57,7 @@ It positions itself as *Inline Documentation for RESTful web APIs*. apiDoc creat
 
 ### Cons
 
-- As far as I got from their presentation, support only *Code first* approach.
+- As far as I got from their presentation, support only **Code first** approach.
 - It's Less powerful than Swagger tools.
 
 ## Postman
