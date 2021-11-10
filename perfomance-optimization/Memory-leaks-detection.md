@@ -2,7 +2,7 @@
 
 ## Garbage collector
 
-JavaScript is one of the so called garbage collected languages. The main cause for leaks in garbage collected languages are unwanted references.
+JavaScript is one of the so-called garbage collected languages. The main cause for leaks in garbage-collected languages is unwanted references.
 
 ## Mark-and-sweep
 
@@ -22,13 +22,13 @@ Unwanted references are are variables kept somewhere in the code that will not b
 2. Forgotten timers or callbacks
 3. Out of DOM references
 4. Closures
-5. Pieces of strings pointed to huge strings, which are considered as removed
+5. Pieces of strings pointed to huge strings, which are considered removed
 
 ## How to detect memory leaks
 
 **Chrome DevTools** `Memory` tab.
 
-You can see current usage of memory, make a snapshot, profile memory.
+You can see the current usage of memory, make a snapshot, profile memory.
 
 ## *Links*
 
