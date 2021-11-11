@@ -24,7 +24,7 @@ Imagine that instead of a small app, you need to maintain a huge platform consis
 - **Basel** is Google’s monorepo-oriented build system.
 - **Yarn** is a JavaScript dependency management tool that supports monorepos through workspaces.
 - **Lerna** is a tool for managing JavaScript projects with multiple packages, built on Yarn. Lerna is focused on linking multiple packages from the same project and managing npm publishing.
-- **Nx** is extensible dev tools for monorepos. Its focused on managing development workflow for multiple packages. Nx doesn't rebuild and retest everything on every commit - it only rebuilds what is necessary.
+- **Nx** is an extensible dev tool for monorepos. It's focused on managing development workflow for multiple packages. Nx doesn't rebuild and retest everything on every commit - it only rebuilds what is necessary.
 
 ## *Links*
 
