@@ -33,7 +33,7 @@ It can be difficult to build integrations between different parts of the applica
 
 ### Run-time integration via JavaScript
 
-Each micro frontend is included onto the page using a `<script>` tag, and upon load exposes a global function as its entry-point. The container application then determines which micro frontend should be mounted, and calls the relevant function to tell a micro frontend when and where to render itself.
+Each micro frontend is included on the page using a `<script>` tag, and upon load exposes a global function as its entry-point. The container application then determines which micro frontend should be mounted, and calls the relevant function to tell a micro frontend when and where to render itself.
 
 ```javaScript
 <html>
@@ -79,12 +79,12 @@ Use any approach to avoid collisions.
 
 ### Shared component libraries
 
-Let the teams create their own components and after a while some of them could be moved to the library.
-Keep there dumb components only with a UI (not business) logic. There should be someone dedicated to take care about the library.
+Let the teams create their own components and after a while, some of them could be moved to the library.
+Keep there dumb components only with a UI (not business) logic. There should be someone dedicated to take care of the library.
 
 ### Cross-application communication
 
-It's better having them communicate as little as possible.
+It's better to have them communicate as little as possible.
 
 1. Custom events allow micro frontends to communicate indirectly.
 2. The React model of passing callbacks and data from the container application to the micro frontends.alternative i
@@ -92,7 +92,7 @@ It's better having them communicate as little as possible.
 
 Avoid having any shared state.
 
-You could implement some form of consumer-driven contracts, so that each micro frontend can specify what it requires of other micro frontends.
+You could implement some form of consumer-driven contracts so that each micro frontend can specify what it requires of other micro frontends.
 
 ### Backend communication
 
