@@ -92,7 +92,7 @@ It's better to have them communicate as little as possible. You may do it these 
 
 Avoid having any shared state.
 
-You could implement some form of consumer-driven contracts so that each micro frontend can specify what it requires of other micro frontends.
+You could implement some form of consumer-driven contracts so that each micro frontend can specify what it requires from other micro frontends.
 
 ### Backend communication
 
