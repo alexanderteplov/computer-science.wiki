@@ -93,7 +93,7 @@ class Application is
 
 ### Abstract Factory
 
-It's mostly a development of a Factory Method. Group of factory and some supportive methods could be separated from there entities into an abstract class. We can specify a dependency with this abstract factory, decoupling entities and their creating. Also we can build an abstract factory on top of the Prototype pattern.
+It's mostly the development of a Factory Method. Group of the factory and some supportive methods could be separated from their entities into an abstract class. We can specify a dependency with this abstract factory, decoupling entities and their creating. Also, we can build an abstract factory on top of the Prototype pattern.
 
 <details>
 <summary>Pseudo code</summary>
@@ -197,7 +197,7 @@ class ApplicationConfigurator is
 
 ### Prototype
 
-It's really similar to the Factory Method. A class of some entity has a `clone()` method allowing to copy instances with their values. The main difference is an impossibility to configure a new object. It's a full copy of a cloned one.
+It's really similar to the Factory Method. A class of some entity has a `clone()` method allowing to copy instances with their values. The main difference is the impossibility to configure a new object. It's a full copy of a cloned one.
 
 <details>
 <summary>Pseudo code</summary>
@@ -300,7 +300,7 @@ class Application is
 
 ### Builder
 
-With the Builder pattern we can specify ways to create entities with different sets of common properties. So we create a preset of all the possible properties to define any object from this family. And then, configure this preset into different ready to use configurations.
+With the Builder pattern, we can specify ways to create entities with different sets of common properties. So we create a preset of all the possible properties to define any object from this family. And then, configure this preset into different ready to use configurations.
 
 <details>
 <summary>Pseudo code</summary>
@@ -458,7 +458,7 @@ class Application is
 
 ### Singleton
 
-A class with a unique instance throughout the whole app. To control its uniqueness we make an agreement to create any object of a such class only with designated method. This method creates a new instance if there is no existing one or returns an only existing.
+A class with a unique instance throughout the whole app. To control its uniqueness we make an agreement to create any object of such class only with the designated method. This method creates a new instance if there is no existing one or returns only existing.
 
 <details>
 <summary>Pseudo code</summary>
@@ -517,7 +517,7 @@ class Application is
 
 ### Adapter
 
-Adapter wraps some object with incompatible interface making it compatible. So its a mapper between the different interfaces of the host and the client.
+The adapter wraps some object with incompatible interface making it compatible. So it's a mapper between the different interfaces of the host and the client.
 
 <details>
 <summary>Pseudo code</summary>
@@ -586,7 +586,7 @@ hole.fits(large_sqpeg_adapter) // false
 
 ### Decorator
 
-Decorator wpars an object enhancing it. It adds some extra fields when keeping the original interface the same.
+The decorator wraps an object enhancing it. It adds some extra fields when keeping the original interface the same.
 
 <details>
 <summary>Pseudo code</summary>
@@ -872,7 +872,7 @@ class Application is
 
 ### Bridge
 
-Bridge is similar to adapter but is designed upfront to decouple entities natural interfaces from a user interface with usually differing and wider functionality.
+The Bridge is similar to the Adapter but is designed upfront to decouple entities natural interfaces from a user interface with usually differing and wider functionality.
 
 <details>
 <summary>Pseudo code</summary>
@@ -1271,7 +1271,7 @@ class MonstersAI extends GameAI is
 
 State lets an object alter its behavior when its internal state changes. It appears as if the object changed its class.
 
-State can be considered as an extension of Strategy.
+The State can be considered as an extension of Strategy.
 
 <details>
 <summary>Pseudo code</summary>
