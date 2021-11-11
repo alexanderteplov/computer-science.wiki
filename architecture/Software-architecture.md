@@ -19,7 +19,7 @@
 
 - Identify Stakeholders (to communicate with)
 - Understand the Problem, Functional Requirements (solve a valid business problem or have a recognizable return on investment (ROI))
-- Identify Design Elements and their Relationships (boundaries and context of the system).
+- Identify Design Elements and their Relationships (boundaries and context of the system)
 - Evaluate the Architecture Design (Non-Functional Requirements, quality attributes, constraints)
 - Prioritize quality attributes (trade-off analysis, suffer ones for others)
 - Transform the Architecture Design (quality attributes oriented - optimization of solutions using various patterns)
