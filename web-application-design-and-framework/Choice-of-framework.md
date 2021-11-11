@@ -2,10 +2,10 @@
 
 Consider next:
 
-- community, github stars, repos, forks, components
+- community, GitHub stars, repos, forks, components
 - documentation
 - support, new versions
-- popularity trends (npm, google, stackoverflow)
+- popularity trends (npm, google, StackOverflow)
 - learning curve
 - features out of the box
 - extending with new features
