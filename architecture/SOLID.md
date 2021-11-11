@@ -6,7 +6,7 @@ For any changes in a module, there should be only a single reason.
 
 ## O = Open-closed Principle
 
-An interface should be open to extension and close to changes.
+An interface should be open to extension and closed to changes.
 
 ## L = Liskov (Barbara) Substitution Principle
 
