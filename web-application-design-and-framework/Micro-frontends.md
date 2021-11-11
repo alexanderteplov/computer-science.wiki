@@ -84,10 +84,10 @@ Keep there dumb components only with a UI (not business) logic. There should be 
 
 ### Cross-application communication
 
-It's better to have them communicate as little as possible.
+It's better to have them communicate as little as possible. You may do it these ways:
 
 1. Custom events allow micro frontends to communicate indirectly.
-2. The React model of passing callbacks and data from the container application to the micro frontends.alternative i
+2. The React model of passing callbacks and data from the container application to the micro frontends.
 3. Use the address bar as a communication mechanism.
 
 Avoid having any shared state.
