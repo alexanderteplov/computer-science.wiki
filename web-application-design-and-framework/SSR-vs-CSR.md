@@ -14,7 +14,7 @@
 - Slower initial load
 - Unpredictable performance – you never know if your user will open and ‘compile’ your website on a mobile device with a very slow internet connection or not updated browser
 - Client-side routing solutions can delay web crawling
-- SEO – if you not implemented correctly
+- SEO – if you didn't implement correctly
 - Initial req loads the page, CSS, layout, js,
 - Some or all content is not included
 
@@ -30,10 +30,10 @@
 
 ### Cons
 
-- TTFB (Time to first byte) is slower; your server has to spend some time to prepare HTML for your page instead of sending almost empty HTML doc with link to javascript
-- The server will be busier, can execute fewer request per second
+- TTFB (Time to first byte) is slower; your server has to spend some time preparing HTML for your page instead of sending an almost empty HTML doc with a link to javascript
+- The server will be busier, can execute fewer requests per second
 - HTML doc will be bigger
-- The page is viewable sooner, but it’s not interactive and the beginning, a user has to wait until react will be done executing
+- The page is viewable sooner, but it’s not interactive and in the beginning, a user has to wait until react will be done executing
 - Full page reload after routes change
 
 ## *Links*
