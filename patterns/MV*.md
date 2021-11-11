@@ -4,11 +4,11 @@
 
 ### Components
 
-The **Model** refers to the data and business functionality of the application. This is often represented by a Domain Model where objects are used to model real world entities and processes by representing their properties and behavior.
+The **Model** refers to the data and business functionality of the application. This is often represented by a Domain Model where objects are used to model real-world entities and processes by representing their properties and behavior.
 
 The **View** is the visual representation of the Model and is comprised of the screens and widgets used within an application.
 
-The **Controller** is a component which responds to user input such as data entry and commands issued from a keyboard or mouse. Its responsibility is to act as a bridge between the human and the application, allowing the user to interact with the screen and data.
+The **Controller** is a component that responds to user input such as data entry and commands issued from a keyboard or mouse. Its responsibility is to act as a bridge between the human and the application, allowing the user to interact with the screen and data.
 
 In Web applications, the View is the content (generally HTML and associated client-side script) returned to the Web client.
 
@@ -16,7 +16,7 @@ Web-based MVC Controllers process delegated HTTP requests (or information derive
 
 ### Communication
 
-The Model contains no direct link to the View or Controller, and may be modified by the View, Controller, or other objects with the system. When notification to the View and Controller are necessary, the Model uses the Observer Pattern to send a message notifying observing objects that its data has changed.
+The Model contains no direct link to the View or Controller and may be modified by the View, Controller, or other objects with the system. When notification to the View and Controller are necessary, the Model uses the Observer Pattern to send a message notifying observing objects that its data has changed.
 
 The View and Controller components work together to allow the user to view and interact with the Model. Each View is associated with a single Controller, and each Controller is associated with a single View. Both the View and Controller components maintain a direct link to the Model.
 
@@ -36,7 +36,7 @@ The **Model** refers to the data and business functionality of the application.
 
 The **View** is the visual representation of the Model and is comprised of the screens and widgets used within an application.
 
-The **Presenter** is a component which contains the presentation logic which interacts with the Model.
+The **Presenter** is a component that contains the presentation logic which interacts with the Model.
 
 ### Communication
 
@@ -55,7 +55,7 @@ Both designs are very similar. The key differences are:
 
 ### Components
 
-**Model** refers either to a domain model, which represents real state content (an object-oriented approach), or to the data access layer, which represents content (a data-centric approach).
+**Model** refers either to a domain model, which represents real state content (an object-oriented approach) or to the data access layer, which represents content (a data-centric approach).
 
 As in the model–view–controller (MVC) and model–view–presenter (MVP) patterns, **View** is the structure, layout, and appearance of what a user sees on the screen. It displays a representation of the model and receives the user's interaction with the view (mouse clicks, keyboard input, screen tap gestures, etc.), and it forwards the handling of these to the view model via the data binding (properties, event callbacks, etc.) that is defined to link the view and view model.
 
