@@ -102,7 +102,7 @@ The guiding principle here is that the team building a particular micro frontend
 
 ### Testing
 
-The obvious specific is an integration testing of the various micro-frontends with the container application.
+The obvious peculiarity is an integration testing of the various micro-frontends with the container application.
 
 Use unit tests to cover low-level business logic and rendering logic, and functional/end-to-end tests just to validate that the page is assembled correctly.
 
