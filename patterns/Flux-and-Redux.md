@@ -17,12 +17,12 @@
 
 ### Components
 
-1. **Actions**. An action is a plain JavaScript object that has a type field. You can think of an action as an event that describes something that happened in the application. Actions may or may not carry a payload (a piece data).
-2. **Reducers**. Reducers are pure functions that take the previous state and an action, and return the next state. You can think of a reducer as an event listener which handles events based on the received action (event) type.
+1. **Actions**. An action is a plain JavaScript object that has a type field. You can think of an action as an event that describes something that happened in the application. Actions may or may not carry a payload (a piece of data).
+2. **Reducers**. Reducers are pure functions that take the previous state and an action and return the next state. You can think of a reducer as an event listener which handles events based on the received action (event) type.
    - They should only calculate the new state value based on the state and action arguments
    - They are not allowed to modify the existing state. Instead, they must make immutable updates, by copying the existing state and making changes to the copied values.
    - They must not do any asynchronous logic, calculate random values, or cause other "side effects".
-3. **Store**. The current Redux application state lives in an object called the store. The store is created by passing in a reducer, and has a method called getState that returns the current state value. The Redux store has a method called **Dispatch**. The only way to update the state is to call `store.dispatch()` and pass in an action object. The store will run its reducer function and save the new state value inside, and we can call `getState()` to retrieve the updated value
+3. **Store**. The current Redux application state lives in an object called the store. The store is created by passing in a reducer and has a method called getState that returns the current state value. The Redux store has a method called **Dispatch**. The only way to update the state is to call `store.dispatch()` and pass in an action object. The store will run its reducer function and save the new state value inside, and we can call `getState()` to retrieve the updated value
 4. **Selectors**. Selectors are functions that know how to extract specific pieces of information from a store state value. As an application grows bigger, this can help avoid repeating logic as different parts of the app need to read the same data.
 
 ### Key principles against a bare Flux
