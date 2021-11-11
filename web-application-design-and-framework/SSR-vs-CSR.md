@@ -11,7 +11,7 @@
 
 ### Cons
 
-- Slower initial load (blocking resources CSS, layout, js)
+- Slower initial load (blocking resources: CSS, layout, js)
 - Unpredictable performance – you never know if your user will open and ‘compile’ your website on a mobile device with a very slow internet connection or not updated browser
 - Client-side routing solutions can delay web crawling
 - SEO – if you didn't implement correctly
