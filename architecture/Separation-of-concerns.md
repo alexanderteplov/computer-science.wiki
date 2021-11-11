@@ -7,7 +7,7 @@ We can speak about:
 - SoC for programming functions
 - SoC for modules
 - SoC for the system’s design
-- Soc for a web site:
+- Soc for a website:
   - Style and presentation
   - Business Logic
   - Content
