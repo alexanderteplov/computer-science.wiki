@@ -2,7 +2,7 @@
 
 ## You Ain't Gonna Need It
 
-It’s a principle from software development methodology of Extreme Programming (XP).
+It’s a principle from the software development methodology of Extreme Programming (XP).
 
 *Ron Jeffries*, one of the co-founders of the XP, once said:
 
