@@ -2,7 +2,7 @@
 
 Starting from React v16.0 [Reconciliation algorithm](Reconciliation) based on Fiber Architecture.
 
-Fibers, are simply the new form of JavaScript objects, representing React Components. The most probably they are sort of wrappers around React Components with some additional features like fiber type, fiber priority and others.
+Fibers, are simply the new form of JavaScript objects, representing React Components. Most probably they are sort of wrappers around React Components with some additional features like fiber type, fiber priority and others.
 
 To deal with fibers React teams reimplements sort of browser call stack inside React engine. This allows React to control the orders of execution of fibers, schedule, delay and continue them.
 
