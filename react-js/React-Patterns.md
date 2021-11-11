@@ -1,6 +1,6 @@
 # React Patterns
 
-1. One way data flow (passing props down)
+1. One-way data flow (passing props down)
 2. Wrapper components
 3. HoC
 4. Render props
@@ -52,7 +52,7 @@ Warning:
 
 - based on dependency
 - the less coupled
-- the most clear in usage
+- the clearest in usage
 - testable itself
 - testable components
 - no naming collision
