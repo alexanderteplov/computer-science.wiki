@@ -15,7 +15,7 @@
 - Unpredictable performance – you never know if your user will open and ‘compile’ your website on a mobile device with a very slow internet connection or not updated browser
 - Client-side routing solutions can delay web crawling
 - SEO – if you didn't implement correctly
-- Some or all content is not included
+- Some or all content is not included during the first loading
 
 ## SSR
 
