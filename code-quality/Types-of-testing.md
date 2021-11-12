@@ -9,8 +9,8 @@
 - Sanity testing
 - Regression testing
 - Acceptance testing
-- White box testing
-- Black box testing
+- White-box testing
+- Black-box testing
 - Interface testing
 
 ## Non-functional testing
