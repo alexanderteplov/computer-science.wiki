@@ -18,7 +18,7 @@ Time efficiency is `O(n)` (Big-O notation) with taking into account size `n` and
 
 The goal when writing any code is to be as efficient as possible under the given constraints.
 
-Overdoing it is bad too. This is known as "premature optimization" and should be avoided. Only optimize what you need to optimize.
+Overdoing is bad too. This is known as "premature optimization" and should be avoided. Only optimize what you need to optimize.
 
 ## Readability
 
