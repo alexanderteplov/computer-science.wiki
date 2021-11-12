@@ -4,7 +4,7 @@
 
 The Ice Cream Cone anti-pattern on the right demonstrates the overall of the manual tests that shouldn't happen.
 
-It's better to keep the ration of kinds of tests as described on the left approach, The Testing Pyramid pattern.
+It's better to keep the ratio of kinds of tests as described on the left approach, The Testing Pyramid pattern.
 
 <img src="code-quality/images/testing-honeycomp.png" width="450px" />
 
