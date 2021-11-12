@@ -16,11 +16,11 @@ The developer shouldn’t hesitate to run the unit tests. Tests should run in a 
 - SHould be divided into three parts according to AAA pattern:
   - **Arrange**. All the data should be provided to the test when you’re about to run the test and it should not depend on the environment you are running the tests.
   - **Act**. Invoke the actual method under test.
-  - **Assert**. At any given point, a unit test should only assert one logical outcome, multiple physical asserts can be part of this physical assert, as long as they all act on the state of the same object.
+  - **Assert**. At any given point, a unit test should only assert one logical outcome, multiple physical assertions can be part of this physical assertion, as long as they all act on the state of the same object.
 
 ## Repeatable
 
-- tests should be repeatable and deterministic, their values shouldn’t change based on being run on different environments.
+- tests should be repeatable and deterministic, their values shouldn’t change based on being run in different environments.
 - Each test should set up its own data and should not depend on any external factors to run its test
 
 ## Self-validating
