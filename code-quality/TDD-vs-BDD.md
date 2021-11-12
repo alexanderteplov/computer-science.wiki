@@ -6,7 +6,7 @@
 2. Run all tests. The new test should fail.
 3. Write the simplest code that passes the new test. Inelegant or hard code is acceptable, as long as it passes the test.
 4. All tests should now pass. If any fail, the new code must be revised until they pass.
-5. Refactor as needed, using tests after each refactor to ensure that functionality is preserved.
+5. Refactor as needed, using tests after each refactoring to ensure that functionality is preserved.
 
 Repeat
 
